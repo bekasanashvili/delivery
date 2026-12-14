@@ -1,69 +1,59 @@
-import Image from "next/image";
+import { Banknote, MapPin, Truck } from "lucide-react";
+import { dbConnect } from "@/lib/db";
+import { getT } from "@/lib/i18n/server";
+import { getSettings } from "@/lib/parcels";
+import { gel } from "@/lib/format";
+import { TrackSearch } from "@/components/track-search";
+import { LinkButton } from "@/components/link-button";
 
-export default function Home() {
+export default async function Home() {
+  const { t } = await getT();
+  await dbConnect();
+  const settings = await getSettings();
+  const features = [
+    { icon: Truck, title: t.home.f1t, text: t.home.f1d },
+    { icon: Banknote, title: t.home.f2t, text: t.home.f2d },
+    { icon: MapPin, title: t.home.f3t, text: t.home.f3d },
+  ];
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert h-5 w-[100px]"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the{" "}
-            <code className="rounded bg-black/[.06] px-1.5 py-0.5 font-mono text-[0.9em] dark:bg-white/[.08]">
-              page.tsx
-            </code>{" "}
-            file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
+    <>
+      <section className="relative overflow-hidden border-b">
+        <div aria-hidden className="pointer-events-none absolute -right-40 -top-40 size-[520px] rounded-full bg-gold/10 blur-3xl" />
+        <div className="relative mx-auto grid max-w-6xl gap-8 px-4 py-16 md:py-24">
+          <div className="max-w-2xl">
+            <p className="mb-4 h-px w-16 bg-gold" aria-hidden />
+            <h1 className="text-3xl font-semibold tracking-tight text-balance md:text-5xl">{t.home.title}</h1>
+            <p className="mt-4 text-lg text-muted-foreground text-pretty">{t.home.subtitle}</p>
+          </div>
+          <div className="max-w-xl"><TrackSearch size="lg" /></div>
+          <div className="flex flex-wrap gap-3">
+            <LinkButton href="/send" size="lg" className="bg-gold text-navy hover:bg-gold/85">{t.home.sendCta}</LinkButton>
+            <LinkButton href="/register?type=company" size="lg" variant="outline" className="border-gold/60 bg-transparent hover:bg-gold/10">{t.home.businessCta}</LinkButton>
+          </div>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert h-[14px] w-4"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={14}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+      </section>
+      <section className="mx-auto grid max-w-6xl gap-6 px-4 py-12 md:grid-cols-3">
+        {features.map((f) => (
+          <div key={f.title} className="rounded-xl border bg-card p-5">
+            <span className="mb-3 grid size-10 place-items-center rounded-lg bg-gold/20 text-navy ring-1 ring-gold/40 dark:text-gold"><f.icon className="size-5" /></span>
+            <h2 className="font-medium">{f.title}</h2>
+            <p className="mt-1 text-sm text-muted-foreground">{f.text}</p>
+          </div>
+        ))}
+      </section>
+      <section className="mx-auto max-w-6xl px-4 pb-16">
+        <h2 className="mb-4 text-xl font-semibold">{t.home.tariffs}</h2>
+        <div className="grid max-w-md grid-cols-2 gap-4">
+          <div className="rounded-xl border bg-card p-5">
+            <p className="text-sm text-muted-foreground">{t.home.tbilisi}</p>
+            <p className="text-2xl font-semibold">{gel(settings.tbilisiTariff)}</p>
+          </div>
+          <div className="rounded-xl border bg-card p-5">
+            <p className="text-sm text-muted-foreground">{t.home.region}</p>
+            <p className="text-2xl font-semibold">{gel(settings.regionTariff)}</p>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+    </>
   );
 }
