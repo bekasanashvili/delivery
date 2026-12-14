@@ -1,6 +1,5 @@
-import { Types } from "mongoose";
 import { dbConnect } from "@/lib/db";
-import { Parcel } from "@/lib/models";
+import { db } from "@/lib/models";
 import { getT } from "@/lib/i18n/server";
 import { requireRole } from "@/lib/auth";
 import { courierOptions } from "@/lib/admin-data";
@@ -39,7 +38,7 @@ export default async function AdminCouriers() {
   const { t, lang } = await getT();
   await dbConnect();
   const [couriers, zones] = await Promise.all([courierOptions(), getZoneOptions()]);
-  const loads = await Parcel.aggregate<{ _id: Types.ObjectId; n: number }>([
+  const loads = await db.parcels().aggregate<{ _id: string; n: number }>([
     { $match: { status: { $in: ACTIVE_STATUSES } } },
     { $project: { c: { $setUnion: [["$pickupCourierId"], ["$deliveryCourierId"]] } } },
     { $unwind: "$c" },

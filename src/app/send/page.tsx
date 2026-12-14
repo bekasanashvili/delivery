@@ -4,7 +4,7 @@ import { getSession } from "@/lib/auth";
 import { getT } from "@/lib/i18n/server";
 import { getSettings } from "@/lib/parcels";
 import { getZoneOptions } from "@/lib/zones";
-import { Company, User } from "@/lib/models";
+import { db } from "@/lib/models";
 import { ParcelForm, type SenderDefaults } from "./parcel-form";
 
 export const metadata = { title: "Send a parcel" };
@@ -20,10 +20,10 @@ export default async function SendPage() {
   let savedAddresses: { id: string; label: string; address: string; zoneId: string; phone?: string }[] = [];
   let shopName: string | undefined;
   if (session) {
-    const user = await User.findById(session.sub).lean();
+    const user = await db.users().findById(session.sub);
     if (user) defaults = { firstName: user.firstName, lastName: user.lastName, phone: user.phone, email: user.email };
     if (session.companyId) {
-      const company = await Company.findById(session.companyId).lean();
+      const company = await db.companies().findById(session.companyId);
       shopName = company?.name;
       savedAddresses = (company?.pickupAddresses ?? []).map((a) => ({
         id: String(a._id),

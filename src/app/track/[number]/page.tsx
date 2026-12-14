@@ -1,6 +1,6 @@
 import { Check, CircleDot } from "lucide-react";
 import { dbConnect } from "@/lib/db";
-import { Parcel, Zone } from "@/lib/models";
+import { db } from "@/lib/models";
 import { getT } from "@/lib/i18n/server";
 import { fmtDate, gel } from "@/lib/format";
 import { zoneName } from "@/lib/zones";
@@ -24,7 +24,7 @@ export default async function TrackPage({ params, searchParams }: PageProps<"/tr
   const sp = await searchParams;
   const { t, lang } = await getT();
   await dbConnect();
-  const parcel = /^\d{6,12}$/.test(number) ? await Parcel.findOne({ trackingNumber: number }).lean() : null;
+  const parcel = /^\d{6,12}$/.test(number) ? await db.parcels().findOne({ trackingNumber: number }) : null;
 
   if (!parcel) {
     return (
@@ -35,7 +35,7 @@ export default async function TrackPage({ params, searchParams }: PageProps<"/tr
     );
   }
 
-  const zones = await Zone.find({ _id: { $in: [parcel.sender.zoneId, parcel.recipient.zoneId] } }).lean();
+  const zones = await db.zones().find({ _id: { $in: [parcel.sender.zoneId, parcel.recipient.zoneId] } });
   const from = zones.find((z) => String(z._id) === String(parcel.sender.zoneId));
   const to = zones.find((z) => String(z._id) === String(parcel.recipient.zoneId));
   const status = parcel.status as Status;

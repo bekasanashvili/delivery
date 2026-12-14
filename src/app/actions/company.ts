@@ -4,7 +4,7 @@ import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { requireRole } from "@/lib/auth";
 import { dbConnect } from "@/lib/db";
-import { Company, User } from "@/lib/models";
+import { db } from "@/lib/models";
 import type { FormState } from "./auth";
 
 async function requireOwner() {
@@ -27,14 +27,17 @@ export async function addStaffAction(_: FormState, fd: FormData): Promise<FormSt
   const d = staffSchema.safeParse(Object.fromEntries(fd));
   if (!d.success) return { error: "required" };
   const email = d.data.email.toLowerCase();
-  if (await User.exists({ email })) return { error: "emailTaken" };
-  await User.create({
-    ...d.data,
+  if (await db.users().findOne({ email })) return { error: "emailTaken" };
+  const { password, ...profile } = d.data;
+  await db.users().insertOne({
+    ...profile,
     email,
-    passwordHash: await bcrypt.hash(d.data.password, 10),
+    passwordHash: await bcrypt.hash(password, 10),
     role: "company",
     companyId: s.companyId,
     companyRole: "staff",
+    active: true,
+    createdAt: new Date(),
   });
   revalidatePath("/company/team");
   return { ok: "saved" };
@@ -42,7 +45,7 @@ export async function addStaffAction(_: FormState, fd: FormData): Promise<FormSt
 
 export async function removeStaffAction(fd: FormData) {
   const s = await requireOwner();
-  await User.deleteOne({ _id: String(fd.get("id")), companyId: s.companyId, companyRole: "staff" });
+  await db.users().deleteOne({ _id: String(fd.get("id")), companyId: s.companyId, companyRole: "staff" });
   revalidatePath("/company/team");
 }
 
@@ -57,14 +60,14 @@ export async function addAddressAction(_: FormState, fd: FormData): Promise<Form
   const s = await requireOwner();
   const d = addressSchema.safeParse(Object.fromEntries(fd));
   if (!d.success) return { error: "required" };
-  await Company.updateOne({ _id: s.companyId }, { $push: { pickupAddresses: d.data } });
+  await db.companies().updateOne({ _id: s.companyId }, { $push: { pickupAddresses: d.data } });
   revalidatePath("/company/team");
   return { ok: "saved" };
 }
 
 export async function removeAddressAction(fd: FormData) {
   const s = await requireOwner();
-  await Company.updateOne({ _id: s.companyId }, { $pull: { pickupAddresses: { _id: String(fd.get("id")) } } });
+  await db.companies().updateOne({ _id: s.companyId }, { $pull: { pickupAddresses: { _id: String(fd.get("id")) } } });
   revalidatePath("/company/team");
 }
 
@@ -72,10 +75,7 @@ export async function updateCompanyAction(_: FormState, fd: FormData): Promise<F
   const s = await requireOwner();
   const name = String(fd.get("name") ?? "").trim();
   if (!name) return { error: "required" };
-  await Company.updateOne(
-    { _id: s.companyId },
-    { $set: { name, taxId: String(fd.get("taxId") ?? "").trim(), iban: String(fd.get("iban") ?? "").trim() } },
-  );
+  await db.companies().updateOne({ _id: s.companyId }, { $set: { name, taxId: String(fd.get("taxId") ?? "").trim(), iban: String(fd.get("iban") ?? "").trim() } });
   revalidatePath("/company", "layout");
   return { ok: "saved" };
 }

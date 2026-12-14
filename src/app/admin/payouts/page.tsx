@@ -2,7 +2,7 @@ import { dbConnect } from "@/lib/db";
 import { getT } from "@/lib/i18n/server";
 import { requireRole } from "@/lib/auth";
 import { allBalances } from "@/lib/parcels";
-import { Company } from "@/lib/models";
+import { db } from "@/lib/models";
 import { fmtDate, gel } from "@/lib/format";
 import { recordPayoutAction } from "@/app/actions/admin";
 import { ActionForm } from "@/components/action-form";
@@ -18,7 +18,7 @@ export default async function AdminPayouts() {
   await dbConnect();
   const balances = await allBalances();
   const companyIds = balances.filter((b) => b._id.startsWith("company:")).map((b) => b._id.slice(8));
-  const ibans = new Map((await Company.find({ _id: { $in: companyIds } }, { iban: 1 }).lean()).map((c) => [`company:${c._id}`, c.iban]));
+  const ibans = new Map((await db.companies().find({ _id: { $in: companyIds } })).map((c) => [`company:${c._id}`, c.iban]));
 
   if (!balances.length) return <p className="text-sm text-muted-foreground">{t.dash.empty}</p>;
   return (

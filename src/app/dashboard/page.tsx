@@ -1,7 +1,7 @@
 import { Plus } from "lucide-react";
 import { requireRole } from "@/lib/auth";
 import { dbConnect } from "@/lib/db";
-import { Ledger, Parcel } from "@/lib/models";
+import { db } from "@/lib/models";
 import { getT } from "@/lib/i18n/server";
 import { balanceFor } from "@/lib/parcels";
 import { toRows } from "@/lib/parcel-rows";
@@ -19,9 +19,9 @@ export default async function Dashboard() {
   await dbConnect();
   const key = `user:${s.sub}`;
   const [parcels, balance, ledger] = await Promise.all([
-    Parcel.find({ senderUserId: s.sub }).sort({ createdAt: -1 }).limit(100).lean(),
+    db.parcels().find({ senderUserId: s.sub }, { sort: { createdAt: -1 }, limit: 100 }),
     balanceFor(key),
-    Ledger.find({ accountKey: key }).sort({ createdAt: -1 }).limit(20).lean(),
+    db.ledger().find({ accountKey: key }, { sort: { createdAt: -1 }, limit: 20 }),
   ]);
   const rows = await toRows(parcels, lang);
 

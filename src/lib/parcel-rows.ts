@@ -1,5 +1,5 @@
 import "server-only";
-import { Zone, type ParcelDoc } from "./models";
+import { db, type ParcelDoc } from "./models";
 import { zoneName } from "./zones";
 import type { Lang } from "./i18n/dictionaries";
 import type { Status } from "./constants";
@@ -26,7 +26,7 @@ export type ParcelRow = {
 /** Converts lean parcel docs into plain, serializable table rows. */
 export async function toRows(parcels: ParcelDoc[], lang: Lang): Promise<ParcelRow[]> {
   const ids = [...new Set(parcels.flatMap((p) => [String(p.sender.zoneId), String(p.recipient.zoneId)]))];
-  const zones = new Map((await Zone.find({ _id: { $in: ids } }).lean()).map((z) => [String(z._id), z]));
+  const zones = new Map((await db.zones().find({ _id: { $in: ids } })).map((z) => [String(z._id), z]));
   return parcels.map((p) => ({
     id: String(p._id),
     trackingNumber: p.trackingNumber,

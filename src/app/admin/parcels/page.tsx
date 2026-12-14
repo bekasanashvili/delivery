@@ -1,5 +1,5 @@
 import { dbConnect } from "@/lib/db";
-import { Parcel } from "@/lib/models";
+import { db } from "@/lib/models";
 import { getT } from "@/lib/i18n/server";
 import { toRows } from "@/lib/parcel-rows";
 import { courierOptions } from "@/lib/admin-data";
@@ -32,7 +32,7 @@ export default async function AdminParcels({ searchParams }: PageProps<"/admin/p
       { "sender.firstName": re }, { "sender.lastName": re }, { shopName: re },
     ];
   }
-  const [parcels, couriers] = await Promise.all([Parcel.find(filter).sort({ createdAt: -1 }).limit(200).lean(), courierOptions()]);
+  const [parcels, couriers] = await Promise.all([db.parcels().find(filter, { sort: { createdAt: -1 }, limit: 200 }), courierOptions()]);
   const rows = await toRows(parcels, lang);
   return (
     <div className="grid gap-4">

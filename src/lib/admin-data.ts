@@ -1,14 +1,14 @@
 import "server-only";
-import { Parcel, User } from "./models";
+import { db } from "./models";
 import { startOfTodayTbilisi } from "./format";
 
 export async function courierOptions() {
-  const couriers = await User.find({ role: "courier" }).sort({ active: -1, firstName: 1 }).lean();
+  const couriers = await db.users().find({ role: "courier" }, { sort: { active: -1, firstName: 1 } });
   return couriers.map((c) => ({ id: String(c._id), name: `${c.firstName} ${c.lastName}`, active: c.active, zoneIds: (c.zoneIds ?? []).map(String) }));
 }
 
 export async function courierCashToday() {
-  return Parcel.aggregate<{ _id: string; cash: number; card: number; offline: number; n: number }>([
+  return db.parcels().aggregate<{ _id: string; cash: number; card: number; offline: number; n: number }>([
     { $match: { "collected.at": { $gte: startOfTodayTbilisi() } } },
     {
       $group: {

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { dbConnect } from "@/lib/db";
-import { Parcel } from "@/lib/models";
+import { db } from "@/lib/models";
 import { getT } from "@/lib/i18n/server";
 import { toRows } from "@/lib/parcel-rows";
 import { courierCashToday, courierOptions } from "@/lib/admin-data";
@@ -23,11 +23,11 @@ export default async function AdminOverview() {
   const { t, lang } = await getT();
   await dbConnect();
   const [active, unassigned, failed, deliveredToday, attention, couriers, cash] = await Promise.all([
-    Parcel.countDocuments({ status: { $in: ACTIVE_STATUSES } }),
-    Parcel.countDocuments({ status: "CREATED" }),
-    Parcel.countDocuments({ status: "FAILED" }),
-    Parcel.countDocuments({ status: "DELIVERED", deliveredAt: { $gte: startOfTodayTbilisi() } }),
-    Parcel.find(NEEDS_ATTENTION).sort({ createdAt: 1 }).limit(50).lean(),
+    db.parcels().countDocuments({ status: { $in: ACTIVE_STATUSES } }),
+    db.parcels().countDocuments({ status: "CREATED" }),
+    db.parcels().countDocuments({ status: "FAILED" }),
+    db.parcels().countDocuments({ status: "DELIVERED", deliveredAt: { $gte: startOfTodayTbilisi() } }),
+    db.parcels().find(NEEDS_ATTENTION, { sort: { createdAt: 1 }, limit: 50 }),
     courierOptions(),
     courierCashToday(),
   ]);

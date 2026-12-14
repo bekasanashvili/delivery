@@ -1,7 +1,6 @@
-import { Types } from "mongoose";
 import { requireRole } from "@/lib/auth";
 import { dbConnect } from "@/lib/db";
-import { Ledger, Parcel } from "@/lib/models";
+import { db } from "@/lib/models";
 import { getT } from "@/lib/i18n/server";
 import { balanceFor } from "@/lib/parcels";
 import { daysAgo, gel, startOfTodayTbilisi } from "@/lib/format";
@@ -15,26 +14,26 @@ export default async function CompanyOverview() {
   const s = await requireRole("company");
   const { t } = await getT();
   await dbConnect();
-  const companyId = new Types.ObjectId(s.companyId);
+  const companyId = s.companyId;
   const key = `company:${s.companyId}`;
   const since30 = daysAgo(30);
   const since14 = new Date(startOfTodayTbilisi().getTime() - 13 * 86400_000);
 
   const [today, inProgress, delivered, failed, cod, balance, perDay, ledger] = await Promise.all([
-    Parcel.countDocuments({ companyId, createdAt: { $gte: startOfTodayTbilisi() } }),
-    Parcel.countDocuments({ companyId, status: { $in: ACTIVE_STATUSES } }),
-    Parcel.countDocuments({ companyId, status: "DELIVERED", deliveredAt: { $gte: since30 } }),
-    Parcel.countDocuments({ companyId, status: { $in: ["FAILED", "RETURNED"] }, updatedAt: { $gte: since30 } }),
-    Parcel.aggregate<{ total: number }>([
+    db.parcels().countDocuments({ companyId, createdAt: { $gte: startOfTodayTbilisi() } }),
+    db.parcels().countDocuments({ companyId, status: { $in: ACTIVE_STATUSES } }),
+    db.parcels().countDocuments({ companyId, status: "DELIVERED", deliveredAt: { $gte: since30 } }),
+    db.parcels().countDocuments({ companyId, status: { $in: ["FAILED", "RETURNED"] }, updatedAt: { $gte: since30 } }),
+    db.parcels().aggregate<{ total: number }>([
       { $match: { companyId, status: "DELIVERED", deliveredAt: { $gte: since30 } } },
       { $group: { _id: null, total: { $sum: "$codAmount" } } },
     ]),
     balanceFor(key),
-    Parcel.aggregate<{ _id: string; n: number }>([
+    db.parcels().aggregate<{ _id: string; n: number }>([
       { $match: { companyId, createdAt: { $gte: since14 } } },
       { $group: { _id: { $dateToString: { date: "$createdAt", format: "%Y-%m-%d", timezone: "Asia/Tbilisi" } }, n: { $sum: 1 } } },
     ]),
-    Ledger.find({ accountKey: key }).sort({ createdAt: -1 }).limit(15).lean(),
+    db.ledger().find({ accountKey: key }, { sort: { createdAt: -1 }, limit: 15 }),
   ]);
 
   const counts = new Map(perDay.map((d) => [d._id, d.n]));

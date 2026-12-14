@@ -1,0 +1,4567 @@
+{
+  "users": [
+    {
+      "active": true,
+      "createdAt": "2026-12-14T17:04:21.143Z",
+      "passwordHash": "$2b$10$sbcmXLxvqzkPCPL42bvpeeCwOz1oLJJuZ2mdjzYEV8RxYRXhMNwlu",
+      "firstName": "Admin",
+      "lastName": "Demo",
+      "phone": "555000000",
+      "email": "admin@demo.ge",
+      "role": "admin",
+      "_id": "d94a6a89709ca31a8755bfe2"
+    },
+    {
+      "active": true,
+      "createdAt": "2026-12-14T17:04:21.144Z",
+      "passwordHash": "$2b$10$sbcmXLxvqzkPCPL42bvpeeCwOz1oLJJuZ2mdjzYEV8RxYRXhMNwlu",
+      "firstName": "Giorgi",
+      "lastName": "Kurieri",
+      "phone": "555100001",
+      "email": "courier@demo.ge",
+      "role": "courier",
+      "zoneIds": [
+        "1d37ee8cac3c14e78263ac9c",
+        "195fa51ae280196202c684ba",
+        "3d90ce3496d1ff782ea2a904",
+        "44b60070f0c359b160a6c10e",
+        "0e6d1a73227de19335345bc6"
+      ],
+      "_id": "dcab43ba5ae85f7280a4c0a9"
+    },
+    {
+      "active": true,
+      "createdAt": "2026-12-14T17:04:21.144Z",
+      "passwordHash": "$2b$10$sbcmXLxvqzkPCPL42bvpeeCwOz1oLJJuZ2mdjzYEV8RxYRXhMNwlu",
+      "firstName": "Dato",
+      "lastName": "Mgzavri",
+      "phone": "555100002",
+      "email": "courier3@demo.ge",
+      "role": "courier",
+      "zoneIds": [
+        "63581809ad77756bc018bfba",
+        "3f028a596a216e1e8c56ee03",
+        "16a9a81fddc355de21d4c4bf",
+        "dd7064f55c0ec30b3ee84ef4",
+        "867365aee10f26dcd6ca4567"
+      ],
+      "_id": "0ba5e564140e15595935dca8"
+    },
+    {
+      "active": true,
+      "createdAt": "2026-12-14T17:04:21.144Z",
+      "passwordHash": "$2b$10$sbcmXLxvqzkPCPL42bvpeeCwOz1oLJJuZ2mdjzYEV8RxYRXhMNwlu",
+      "firstName": "Nino",
+      "lastName": "Regioni",
+      "phone": "555100003",
+      "email": "courier2@demo.ge",
+      "role": "courier",
+      "zoneIds": [
+        "9315d443da6df27cc494be15",
+        "c77459a5e4d18d5c2f6c39df",
+        "26deaf4833251340814917ab",
+        "58328b9b0f8dd59b62ffef15",
+        "6a70674e0680a890777e831a",
+        "0a278a889071d9b6187677a9",
+        "e1278367c43a587358a0dc35",
+        "e29d8ecd00b2c4d8c7296626",
+        "4d9c56d6c6078a93579c60d1",
+        "32f50829b2ad25e2d1b07394"
+      ],
+      "_id": "e062947ea658e08f3abd8bbc"
+    },
+    {
+      "active": false,
+      "createdAt": "2026-12-14T17:04:21.144Z",
+      "passwordHash": "$2b$10$sbcmXLxvqzkPCPL42bvpeeCwOz1oLJJuZ2mdjzYEV8RxYRXhMNwlu",
+      "firstName": "Beka",
+      "lastName": "Old",
+      "phone": "555100004",
+      "email": "courier4@demo.ge",
+      "role": "courier",
+      "zoneIds": [],
+      "_id": "4e050c9885a2b4bf35022ee8"
+    },
+    {
+      "active": true,
+      "createdAt": "2026-12-14T17:04:21.145Z",
+      "passwordHash": "$2b$10$sbcmXLxvqzkPCPL42bvpeeCwOz1oLJJuZ2mdjzYEV8RxYRXhMNwlu",
+      "firstName": "Ana",
+      "lastName": "Gamgzavni",
+      "phone": "599123456",
+      "email": "user@demo.ge",
+      "role": "individual",
+      "_id": "e2b39c6bba1d1acf4259cce6"
+    },
+    {
+      "active": true,
+      "createdAt": "2026-12-14T17:04:21.145Z",
+      "passwordHash": "$2b$10$sbcmXLxvqzkPCPL42bvpeeCwOz1oLJJuZ2mdjzYEV8RxYRXhMNwlu",
+      "firstName": "Luka",
+      "lastName": "Maghazia",
+      "phone": "577222333",
+      "email": "company@demo.ge",
+      "role": "company",
+      "companyRole": "owner",
+      "_id": "e9dab7295143fdf1762ad260",
+      "companyId": "f20a71a802fc3a40a3a6c416"
+    },
+    {
+      "active": true,
+      "createdAt": "2026-12-14T17:04:21.146Z",
+      "passwordHash": "$2b$10$sbcmXLxvqzkPCPL42bvpeeCwOz1oLJJuZ2mdjzYEV8RxYRXhMNwlu",
+      "firstName": "Mari",
+      "lastName": "Operatori",
+      "phone": "577222335",
+      "email": "staff@demo.ge",
+      "role": "company",
+      "companyRole": "staff",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "_id": "4fb0b80fd1ff11ea7567bae7"
+    },
+    {
+      "active": true,
+      "createdAt": "2026-12-14T17:04:21.147Z",
+      "passwordHash": "$2b$10$sbcmXLxvqzkPCPL42bvpeeCwOz1oLJJuZ2mdjzYEV8RxYRXhMNwlu",
+      "firstName": "Tako",
+      "lastName": "Fashion",
+      "phone": "558444555",
+      "email": "fashion@demo.ge",
+      "role": "company",
+      "companyRole": "owner",
+      "_id": "be5b410b962c809a7e8b9d48",
+      "companyId": "c232ad387303440d8ea8a8ca"
+    }
+  ],
+  "companies": [
+    {
+      "name": "Demo Shop",
+      "taxId": "405123456",
+      "iban": "GE29NB0000000101904917",
+      "ownerId": "e9dab7295143fdf1762ad260",
+      "pickupAddresses": [
+        {
+          "_id": "6c6f4fbc6f81add5f726691d",
+          "label": "Warehouse",
+          "address": "Kazbegi Ave 10",
+          "zoneId": "195fa51ae280196202c684ba",
+          "phone": "577222333"
+        },
+        {
+          "_id": "826067d4afcdff8741a62606",
+          "label": "Showroom",
+          "address": "Paliashvili St 44",
+          "zoneId": "1d37ee8cac3c14e78263ac9c",
+          "phone": "577222334"
+        }
+      ],
+      "createdAt": "2026-12-14T17:04:21.145Z",
+      "_id": "f20a71a802fc3a40a3a6c416"
+    },
+    {
+      "name": "Tbilisi Fashion",
+      "ownerId": "be5b410b962c809a7e8b9d48",
+      "pickupAddresses": [
+        {
+          "_id": "025949f5b898dc9fe7ee53b5",
+          "label": "Studio",
+          "address": "Tsereteli Ave 116",
+          "zoneId": "dd7064f55c0ec30b3ee84ef4",
+          "phone": "558444555"
+        }
+      ],
+      "createdAt": "2026-12-14T17:04:21.147Z",
+      "_id": "c232ad387303440d8ea8a8ca"
+    }
+  ],
+  "zones": [
+    {
+      "name_ka": "ვაკე",
+      "name_en": "Vake",
+      "type": "tbilisi",
+      "order": 0,
+      "active": true,
+      "_id": "1d37ee8cac3c14e78263ac9c"
+    },
+    {
+      "name_ka": "საბურთალო",
+      "name_en": "Saburtalo",
+      "type": "tbilisi",
+      "order": 1,
+      "active": true,
+      "_id": "195fa51ae280196202c684ba"
+    },
+    {
+      "name_ka": "მთაწმინდა",
+      "name_en": "Mtatsminda",
+      "type": "tbilisi",
+      "order": 2,
+      "active": true,
+      "_id": "3d90ce3496d1ff782ea2a904"
+    },
+    {
+      "name_ka": "კრწანისი",
+      "name_en": "Krtsanisi",
+      "type": "tbilisi",
+      "order": 3,
+      "active": true,
+      "_id": "44b60070f0c359b160a6c10e"
+    },
+    {
+      "name_ka": "ისანი",
+      "name_en": "Isani",
+      "type": "tbilisi",
+      "order": 4,
+      "active": true,
+      "_id": "0e6d1a73227de19335345bc6"
+    },
+    {
+      "name_ka": "სამგორი",
+      "name_en": "Samgori",
+      "type": "tbilisi",
+      "order": 5,
+      "active": true,
+      "_id": "63581809ad77756bc018bfba"
+    },
+    {
+      "name_ka": "ჩუღურეთი",
+      "name_en": "Chughureti",
+      "type": "tbilisi",
+      "order": 6,
+      "active": true,
+      "_id": "3f028a596a216e1e8c56ee03"
+    },
+    {
+      "name_ka": "დიდუბე",
+      "name_en": "Didube",
+      "type": "tbilisi",
+      "order": 7,
+      "active": true,
+      "_id": "16a9a81fddc355de21d4c4bf"
+    },
+    {
+      "name_ka": "ნაძალადევი",
+      "name_en": "Nadzaladevi",
+      "type": "tbilisi",
+      "order": 8,
+      "active": true,
+      "_id": "dd7064f55c0ec30b3ee84ef4"
+    },
+    {
+      "name_ka": "გლდანი",
+      "name_en": "Gldani",
+      "type": "tbilisi",
+      "order": 9,
+      "active": true,
+      "_id": "867365aee10f26dcd6ca4567"
+    },
+    {
+      "name_ka": "აჭარა",
+      "name_en": "Adjara",
+      "type": "region",
+      "order": 10,
+      "active": true,
+      "_id": "9315d443da6df27cc494be15"
+    },
+    {
+      "name_ka": "გურია",
+      "name_en": "Guria",
+      "type": "region",
+      "order": 11,
+      "active": true,
+      "_id": "c77459a5e4d18d5c2f6c39df"
+    },
+    {
+      "name_ka": "იმერეთი",
+      "name_en": "Imereti",
+      "type": "region",
+      "order": 12,
+      "active": true,
+      "_id": "26deaf4833251340814917ab"
+    },
+    {
+      "name_ka": "კახეთი",
+      "name_en": "Kakheti",
+      "type": "region",
+      "order": 13,
+      "active": true,
+      "_id": "58328b9b0f8dd59b62ffef15"
+    },
+    {
+      "name_ka": "ქვემო ქართლი",
+      "name_en": "Kvemo Kartli",
+      "type": "region",
+      "order": 14,
+      "active": true,
+      "_id": "6a70674e0680a890777e831a"
+    },
+    {
+      "name_ka": "მცხეთა-მთიანეთი",
+      "name_en": "Mtskheta-Mtianeti",
+      "type": "region",
+      "order": 15,
+      "active": true,
+      "_id": "0a278a889071d9b6187677a9"
+    },
+    {
+      "name_ka": "რაჭა-ლეჩხუმი და ქვემო სვანეთი",
+      "name_en": "Racha-Lechkhumi and Kvemo Svaneti",
+      "type": "region",
+      "order": 16,
+      "active": true,
+      "_id": "e1278367c43a587358a0dc35"
+    },
+    {
+      "name_ka": "სამეგრელო-ზემო სვანეთი",
+      "name_en": "Samegrelo-Zemo Svaneti",
+      "type": "region",
+      "order": 17,
+      "active": true,
+      "_id": "e29d8ecd00b2c4d8c7296626"
+    },
+    {
+      "name_ka": "სამცხე-ჯავახეთი",
+      "name_en": "Samtskhe-Javakheti",
+      "type": "region",
+      "order": 18,
+      "active": true,
+      "_id": "4d9c56d6c6078a93579c60d1"
+    },
+    {
+      "name_ka": "შიდა ქართლი",
+      "name_en": "Shida Kartli",
+      "type": "region",
+      "order": 19,
+      "active": true,
+      "_id": "32f50829b2ad25e2d1b07394"
+    }
+  ],
+  "settings": [
+    {
+      "_id": "global",
+      "tbilisiTariff": 5,
+      "regionTariff": 10,
+      "tbilisiViaHub": false,
+      "hubAddress": ""
+    }
+  ],
+  "counters": [
+    {
+      "_id": "tracking",
+      "seq": 64
+    }
+  ],
+  "parcels": [
+    {
+      "trackingNumber": "100000001",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Giorgi",
+        "lastName": "Jgharkava",
+        "phone": "595506825",
+        "address": "Kazbegi Ave 30, apt 12",
+        "zoneId": "44b60070f0c359b160a6c10e"
+      },
+      "description": "Cosmetics set",
+      "paymentType": "cod",
+      "codAmount": 245,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 245,
+      "senderReceives": 240,
+      "notify": "none",
+      "viaHub": false,
+      "status": "CREATED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T12:34:21.147Z"
+        }
+      ],
+      "createdAt": "2026-12-14T12:04:21.147Z",
+      "updatedAt": "2026-12-14T12:34:21.147Z",
+      "_id": "33117bebd8bab8964db28e66"
+    },
+    {
+      "trackingNumber": "100000002",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Ketevan",
+        "lastName": "Jgharkava",
+        "phone": "578792316",
+        "address": "Agmashenebeli Ave 42, apt 23",
+        "zoneId": "9315d443da6df27cc494be15"
+      },
+      "description": "Cosmetics set",
+      "paymentType": "cod",
+      "codAmount": 45,
+      "feePayer": "recipient",
+      "tariff": 10,
+      "recipientPays": 55,
+      "senderReceives": 45,
+      "notify": "none",
+      "viaHub": true,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T13:52:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T14:38:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-14T15:06:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-14T15:16:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-14T15:27:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-14T16:57:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "deliveredAt": "2026-12-14T16:57:21.147Z",
+      "collected": {
+        "method": "card",
+        "amount": 55,
+        "at": "2026-12-14T16:57:21.147Z",
+        "courierId": "e062947ea658e08f3abd8bbc"
+      },
+      "createdAt": "2026-12-14T13:04:21.147Z",
+      "updatedAt": "2026-12-14T16:57:21.147Z",
+      "_id": "c829bc52953d33745662e983"
+    },
+    {
+      "trackingNumber": "100000003",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Tamar",
+        "lastName": "Chkheidze",
+        "phone": "559589331",
+        "address": "Tamar Mepe Ave 23, apt 42",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "description": "Books",
+      "paymentType": "cod",
+      "codAmount": 60,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 60,
+      "senderReceives": 55,
+      "notify": "none",
+      "viaHub": false,
+      "status": "PICKED_UP",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T09:58:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T10:15:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-14T11:45:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-14T09:04:21.147Z",
+      "updatedAt": "2026-12-14T11:45:21.147Z",
+      "_id": "f54ef65906dd55c52152c31c"
+    },
+    {
+      "trackingNumber": "100000004",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Davit",
+        "lastName": "Jgharkava",
+        "phone": "563699799",
+        "address": "Abashidze St 56, apt 27",
+        "zoneId": "9315d443da6df27cc494be15"
+      },
+      "paymentType": "cod",
+      "codAmount": 46,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 46,
+      "senderReceives": 36,
+      "notify": "none",
+      "viaHub": true,
+      "status": "OUT_FOR_DELIVERY",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T13:34:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T14:25:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-14T15:17:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-14T15:35:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-14T17:03:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "createdAt": "2026-12-14T13:04:21.147Z",
+      "updatedAt": "2026-12-14T17:03:21.147Z",
+      "_id": "f67335c04b0f6160c097b938"
+    },
+    {
+      "trackingNumber": "100000005",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Irakli",
+        "lastName": "Beridze",
+        "phone": "585449431",
+        "address": "Tsereteli Ave 113, apt 8",
+        "zoneId": "e29d8ecd00b2c4d8c7296626"
+      },
+      "description": "Headphones",
+      "paymentType": "cod",
+      "codAmount": 210,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 210,
+      "senderReceives": 200,
+      "notify": "none",
+      "viaHub": true,
+      "status": "FAILED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T14:41:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T15:16:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-14T16:02:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-14T16:57:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-14T17:03:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "FAILED",
+          "at": "2026-12-14T17:03:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc",
+          "note": "Wrong address"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "failReason": "Wrong address",
+      "createdAt": "2026-12-14T14:04:21.147Z",
+      "updatedAt": "2026-12-14T17:03:21.147Z",
+      "_id": "dbc1cf16c4965e9d32691064"
+    },
+    {
+      "trackingNumber": "100000006",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Keti",
+        "lastName": "Lomidze",
+        "phone": "553637865",
+        "address": "Vazha-Pshavela Ave 31, apt 24",
+        "zoneId": "32f50829b2ad25e2d1b07394"
+      },
+      "description": "Cosmetics set",
+      "paymentType": "cod",
+      "codAmount": 127,
+      "feePayer": "recipient",
+      "tariff": 10,
+      "recipientPays": 137,
+      "senderReceives": 127,
+      "notify": "sms",
+      "viaHub": true,
+      "status": "PICKED_UP",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T12:24:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T13:06:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-14T13:26:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-14T12:04:21.147Z",
+      "updatedAt": "2026-12-14T13:26:21.147Z",
+      "_id": "101a305c0a175828908b7796"
+    },
+    {
+      "trackingNumber": "100000007",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Mariam",
+        "lastName": "Dolidze",
+        "phone": "586630378",
+        "address": "Gorgiladze St 59, apt 22",
+        "zoneId": "3f028a596a216e1e8c56ee03"
+      },
+      "description": "Cosmetics set",
+      "paymentType": "cod",
+      "codAmount": 200,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 200,
+      "senderReceives": 195,
+      "notify": "none",
+      "viaHub": false,
+      "status": "PICKUP_ASSIGNED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T14:32:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T15:06:21.147Z",
+          "note": "auto"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-14T14:04:21.147Z",
+      "updatedAt": "2026-12-14T15:06:21.147Z",
+      "_id": "81e21434abdc44c6fb49a797"
+    },
+    {
+      "trackingNumber": "100000008",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Ketevan",
+        "lastName": "Dolidze",
+        "phone": "589309832",
+        "address": "Gorgiladze St 24, apt 53",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "description": "Perfume",
+      "paymentType": "cod",
+      "codAmount": 111,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 111,
+      "senderReceives": 106,
+      "notify": "email",
+      "viaHub": false,
+      "status": "PICKED_UP",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T14:57:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T15:22:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-14T16:42:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "createdAt": "2026-12-14T14:04:21.147Z",
+      "updatedAt": "2026-12-14T16:42:21.147Z",
+      "_id": "1a10dcbc2f1aace3d4ffb8e7"
+    },
+    {
+      "trackingNumber": "100000009",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Mariam",
+        "lastName": "Khutsishvili",
+        "phone": "557813716",
+        "address": "Rustaveli Ave 26, apt 21",
+        "zoneId": "c77459a5e4d18d5c2f6c39df"
+      },
+      "description": "Bag",
+      "paymentType": "cod",
+      "codAmount": 250,
+      "feePayer": "recipient",
+      "tariff": 10,
+      "recipientPays": 260,
+      "senderReceives": 250,
+      "notify": "none",
+      "viaHub": true,
+      "status": "PICKED_UP",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T15:43:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T15:56:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-14T16:49:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "createdAt": "2026-12-14T15:04:21.147Z",
+      "updatedAt": "2026-12-14T16:49:21.147Z",
+      "_id": "0bac267598d1050bac479458"
+    },
+    {
+      "trackingNumber": "100000010",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Saba",
+        "lastName": "Tsiklauri",
+        "phone": "582558169",
+        "address": "Chavchavadze Ave 76, apt 41",
+        "zoneId": "867365aee10f26dcd6ca4567"
+      },
+      "description": "Dress",
+      "paymentType": "cod",
+      "codAmount": 123,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 123,
+      "senderReceives": 118,
+      "notify": "email",
+      "viaHub": false,
+      "status": "FAILED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T10:26:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T11:22:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-14T12:21:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-14T12:58:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "FAILED",
+          "at": "2026-12-14T13:39:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8",
+          "note": "Recipient did not answer the phone"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "failReason": "Recipient did not answer the phone",
+      "createdAt": "2026-12-14T10:04:21.147Z",
+      "updatedAt": "2026-12-14T13:39:21.147Z",
+      "_id": "757f6b86fe1426905d80fbee"
+    },
+    {
+      "trackingNumber": "100000011",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Tamar",
+        "lastName": "Kvaratskhelia",
+        "phone": "592923133",
+        "address": "Gorgiladze St 7, apt 44",
+        "zoneId": "32f50829b2ad25e2d1b07394"
+      },
+      "description": "Cosmetics set",
+      "paymentType": "cod",
+      "codAmount": 25,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 25,
+      "senderReceives": 15,
+      "notify": "sms",
+      "viaHub": true,
+      "status": "PICKUP_ASSIGNED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T13:54:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T14:33:21.147Z",
+          "note": "auto"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-14T13:04:21.147Z",
+      "updatedAt": "2026-12-14T14:33:21.147Z",
+      "_id": "b384ea1ddb47fb014dd6f196"
+    },
+    {
+      "trackingNumber": "100000012",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Ketevan",
+        "lastName": "Beridze",
+        "phone": "551532706",
+        "address": "Gorgiladze St 49, apt 33",
+        "zoneId": "58328b9b0f8dd59b62ffef15"
+      },
+      "description": "Watch",
+      "paymentType": "prepaid",
+      "codAmount": 0,
+      "feePayer": "recipient",
+      "tariff": 10,
+      "recipientPays": 10,
+      "senderReceives": 0,
+      "notify": "sms",
+      "viaHub": true,
+      "status": "CREATED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T13:52:21.147Z"
+        }
+      ],
+      "createdAt": "2026-12-14T13:04:21.147Z",
+      "updatedAt": "2026-12-14T13:52:21.147Z",
+      "_id": "63102102a4c51a753071a93b"
+    },
+    {
+      "trackingNumber": "100000013",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Davit",
+        "lastName": "Maisuradze",
+        "phone": "553936524",
+        "address": "Agmashenebeli Ave 111, apt 45",
+        "zoneId": "32f50829b2ad25e2d1b07394"
+      },
+      "paymentType": "cod",
+      "codAmount": 35,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 35,
+      "senderReceives": 25,
+      "notify": "none",
+      "viaHub": true,
+      "status": "OUT_FOR_DELIVERY",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T10:32:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T11:14:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-14T11:50:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-14T13:20:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-14T14:34:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "createdAt": "2026-12-14T09:04:21.147Z",
+      "updatedAt": "2026-12-14T14:34:21.147Z",
+      "_id": "5218fcb1dfd8553db7288bc5"
+    },
+    {
+      "trackingNumber": "100000014",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Keti",
+        "lastName": "Maisuradze",
+        "phone": "560692319",
+        "address": "Kazbegi Ave 46, apt 15",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "description": "Watch",
+      "paymentType": "cod",
+      "codAmount": 185,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 185,
+      "senderReceives": 180,
+      "notify": "none",
+      "viaHub": false,
+      "status": "AT_HUB",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T14:18:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T15:18:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-14T16:07:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-14T17:03:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-14T13:04:21.147Z",
+      "updatedAt": "2026-12-14T17:03:21.147Z",
+      "_id": "afe766254451037a825b3124"
+    },
+    {
+      "trackingNumber": "100000015",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Nino",
+        "lastName": "Jgharkava",
+        "phone": "569216531",
+        "address": "Pekini St 47, apt 3",
+        "zoneId": "44b60070f0c359b160a6c10e"
+      },
+      "description": "Cosmetics set",
+      "paymentType": "cod",
+      "codAmount": 235,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 235,
+      "senderReceives": 230,
+      "notify": "sms",
+      "viaHub": false,
+      "status": "OUT_FOR_DELIVERY",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T16:35:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T17:03:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-14T17:03:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-14T17:03:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-14T16:04:21.147Z",
+      "updatedAt": "2026-12-14T17:03:21.147Z",
+      "_id": "96cd10829e6e2410c400858b"
+    },
+    {
+      "trackingNumber": "100000016",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Ana",
+        "lastName": "Chkheidze",
+        "phone": "564576247",
+        "address": "Agmashenebeli Ave 26, apt 25",
+        "zoneId": "9315d443da6df27cc494be15"
+      },
+      "description": "Watch",
+      "paymentType": "prepaid",
+      "codAmount": 0,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 0,
+      "senderReceives": -10,
+      "notify": "sms",
+      "viaHub": true,
+      "status": "PICKUP_ASSIGNED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-14T13:16:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-14T14:45:21.147Z",
+          "note": "auto"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-14T12:04:21.147Z",
+      "updatedAt": "2026-12-14T14:45:21.147Z",
+      "_id": "80a898f7b343ec7371f9a755"
+    },
+    {
+      "trackingNumber": "100000017",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Davit",
+        "lastName": "Kapanadze",
+        "phone": "572776644",
+        "address": "Tamar Mepe Ave 100, apt 38",
+        "zoneId": "63581809ad77756bc018bfba"
+      },
+      "description": "Kids toys",
+      "paymentType": "cod",
+      "codAmount": 184,
+      "feePayer": "recipient",
+      "tariff": 5,
+      "recipientPays": 189,
+      "senderReceives": 184,
+      "notify": "none",
+      "viaHub": false,
+      "status": "PICKUP_ASSIGNED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-13T09:49:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-13T10:34:21.147Z",
+          "note": "auto"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "createdAt": "2026-12-13T09:04:21.147Z",
+      "updatedAt": "2026-12-13T10:34:21.147Z",
+      "_id": "55cf7a05d719f9b4761cd300"
+    },
+    {
+      "trackingNumber": "100000018",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Elene",
+        "lastName": "Gelashvili",
+        "phone": "586696011",
+        "address": "Kazbegi Ave 22, apt 50",
+        "zoneId": "58328b9b0f8dd59b62ffef15"
+      },
+      "description": "Books",
+      "paymentType": "cod",
+      "codAmount": 50,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 50,
+      "senderReceives": 40,
+      "notify": "email",
+      "viaHub": true,
+      "status": "FAILED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-13T15:29:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-13T16:39:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-13T17:45:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-13T18:54:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-13T19:31:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "FAILED",
+          "at": "2026-12-13T20:18:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc",
+          "note": "Recipient refused the parcel"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "failReason": "Recipient refused the parcel",
+      "createdAt": "2026-12-13T14:04:21.147Z",
+      "updatedAt": "2026-12-13T20:18:21.147Z",
+      "_id": "d19d43b4618ec680c4b9b2ec"
+    },
+    {
+      "trackingNumber": "100000019",
+      "isGuest": true,
+      "sender": {
+        "firstName": "Saba",
+        "lastName": "Lomidze",
+        "phone": "553282084",
+        "address": "Chavchavadze Ave 48",
+        "zoneId": "44b60070f0c359b160a6c10e"
+      },
+      "recipient": {
+        "firstName": "Davit",
+        "lastName": "Kvaratskhelia",
+        "phone": "579341898",
+        "address": "Rustaveli Ave 116, apt 44",
+        "zoneId": "3d90ce3496d1ff782ea2a904"
+      },
+      "description": "Books",
+      "paymentType": "cod",
+      "codAmount": 198,
+      "feePayer": "recipient",
+      "tariff": 5,
+      "recipientPays": 203,
+      "senderReceives": 198,
+      "notify": "none",
+      "viaHub": false,
+      "status": "FAILED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-13T15:09:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-13T16:23:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-13T17:23:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-13T18:35:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "FAILED",
+          "at": "2026-12-13T19:06:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9",
+          "note": "Recipient refused the parcel"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "failReason": "Recipient refused the parcel",
+      "createdAt": "2026-12-13T14:04:21.147Z",
+      "updatedAt": "2026-12-13T19:06:21.147Z",
+      "_id": "c32f03092ec76d35229ebd3a"
+    },
+    {
+      "trackingNumber": "100000020",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Ketevan",
+        "lastName": "Lomidze",
+        "phone": "572802461",
+        "address": "Chavchavadze Ave 116, apt 14",
+        "zoneId": "e29d8ecd00b2c4d8c7296626"
+      },
+      "paymentType": "cod",
+      "codAmount": 17,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 17,
+      "senderReceives": 7,
+      "notify": "sms",
+      "viaHub": true,
+      "status": "PICKUP_ASSIGNED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-13T15:35:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-13T16:34:21.147Z",
+          "note": "auto"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-13T15:04:21.147Z",
+      "updatedAt": "2026-12-13T16:34:21.147Z",
+      "_id": "6a01a7f7756b49020ab92577"
+    },
+    {
+      "trackingNumber": "100000021",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Ana",
+        "lastName": "Gelashvili",
+        "phone": "553991764",
+        "address": "Kazbegi Ave 111, apt 53",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "description": "Kids toys",
+      "paymentType": "cod",
+      "codAmount": 222,
+      "feePayer": "recipient",
+      "tariff": 5,
+      "recipientPays": 227,
+      "senderReceives": 222,
+      "notify": "email",
+      "viaHub": false,
+      "status": "PICKUP_ASSIGNED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-13T11:18:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-13T12:10:21.147Z",
+          "note": "auto"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-13T10:04:21.147Z",
+      "updatedAt": "2026-12-13T12:10:21.147Z",
+      "_id": "24d2b797b28a7591d938fded"
+    },
+    {
+      "trackingNumber": "100000022",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Keti",
+        "lastName": "Dolidze",
+        "phone": "562451826",
+        "address": "Kazbegi Ave 17, apt 28",
+        "zoneId": "c77459a5e4d18d5c2f6c39df"
+      },
+      "paymentType": "prepaid",
+      "codAmount": 0,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 0,
+      "senderReceives": -10,
+      "notify": "email",
+      "viaHub": true,
+      "status": "PICKUP_ASSIGNED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-13T10:26:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-13T11:40:21.147Z",
+          "note": "auto"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "createdAt": "2026-12-13T09:04:21.147Z",
+      "updatedAt": "2026-12-13T11:40:21.147Z",
+      "_id": "581c08d23b286909b77aa279"
+    },
+    {
+      "trackingNumber": "100000023",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Ana",
+        "lastName": "Dolidze",
+        "phone": "573297951",
+        "address": "Agmashenebeli Ave 95, apt 32",
+        "zoneId": "44b60070f0c359b160a6c10e"
+      },
+      "description": "Bag",
+      "paymentType": "prepaid",
+      "codAmount": 0,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 0,
+      "senderReceives": -5,
+      "notify": "none",
+      "viaHub": false,
+      "status": "PICKUP_ASSIGNED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-13T15:55:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-13T16:13:21.147Z",
+          "note": "auto"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-13T15:04:21.147Z",
+      "updatedAt": "2026-12-13T16:13:21.147Z",
+      "_id": "3154fb304e57b22f5a454b9e"
+    },
+    {
+      "trackingNumber": "100000024",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Luka",
+        "lastName": "Kvaratskhelia",
+        "phone": "566175525",
+        "address": "Vazha-Pshavela Ave 91, apt 56",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "description": "Cosmetics set",
+      "paymentType": "prepaid",
+      "codAmount": 0,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 0,
+      "senderReceives": -5,
+      "notify": "email",
+      "viaHub": false,
+      "status": "OUT_FOR_DELIVERY",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-13T09:34:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-13T10:41:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-13T10:51:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-13T12:06:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-13T09:04:21.147Z",
+      "updatedAt": "2026-12-13T12:06:21.147Z",
+      "_id": "44b3831fe48b1104ddb82975"
+    },
+    {
+      "trackingNumber": "100000025",
+      "senderUserId": "e2b39c6bba1d1acf4259cce6",
+      "isGuest": false,
+      "sender": {
+        "firstName": "Ana",
+        "lastName": "Gamgzavni",
+        "phone": "599123456",
+        "address": "Kostava St 115",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "recipient": {
+        "firstName": "Luka",
+        "lastName": "Kapanadze",
+        "phone": "586769332",
+        "address": "Tsereteli Ave 42, apt 29",
+        "zoneId": "0a278a889071d9b6187677a9"
+      },
+      "description": "Perfume",
+      "paymentType": "cod",
+      "codAmount": 167,
+      "feePayer": "recipient",
+      "tariff": 10,
+      "recipientPays": 177,
+      "senderReceives": 167,
+      "notify": "sms",
+      "viaHub": true,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-09T11:31:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-09T12:31:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-09T12:57:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-09T13:59:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-09T14:46:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-09T15:38:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "deliveredAt": "2026-12-09T15:38:21.147Z",
+      "collected": {
+        "method": "offline",
+        "amount": 177,
+        "at": "2026-12-09T15:38:21.147Z",
+        "courierId": "e062947ea658e08f3abd8bbc"
+      },
+      "createdAt": "2026-12-09T11:04:21.147Z",
+      "updatedAt": "2026-12-09T15:38:21.147Z",
+      "_id": "faf4e1b53a46e7910d76efda"
+    },
+    {
+      "trackingNumber": "100000026",
+      "senderUserId": "e2b39c6bba1d1acf4259cce6",
+      "isGuest": false,
+      "sender": {
+        "firstName": "Ana",
+        "lastName": "Gamgzavni",
+        "phone": "599123456",
+        "address": "Abashidze St 21",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Tamar",
+        "lastName": "Kapanadze",
+        "phone": "584237197",
+        "address": "Pekini St 33, apt 15",
+        "zoneId": "44b60070f0c359b160a6c10e"
+      },
+      "paymentType": "cod",
+      "codAmount": 117,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 117,
+      "senderReceives": 112,
+      "notify": "none",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-10T11:23:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-10T12:43:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-10T13:00:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-10T13:49:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-10T14:56:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-10T14:56:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 117,
+        "at": "2026-12-10T14:56:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-10T11:04:21.147Z",
+      "updatedAt": "2026-12-10T14:56:21.147Z",
+      "_id": "d2c434ccb94c782740768ad5"
+    },
+    {
+      "trackingNumber": "100000027",
+      "senderUserId": "e2b39c6bba1d1acf4259cce6",
+      "isGuest": false,
+      "sender": {
+        "firstName": "Ana",
+        "lastName": "Gamgzavni",
+        "phone": "599123456",
+        "address": "Tsereteli Ave 82",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "recipient": {
+        "firstName": "Levan",
+        "lastName": "Maisuradze",
+        "phone": "570716620",
+        "address": "Chavchavadze Ave 62, apt 51",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "description": "Bag",
+      "paymentType": "cod",
+      "codAmount": 231,
+      "feePayer": "recipient",
+      "tariff": 5,
+      "recipientPays": 236,
+      "senderReceives": 231,
+      "notify": "sms",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-08T10:51:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-08T11:52:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-08T12:36:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-08T13:45:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-08T14:10:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-08T14:10:21.147Z",
+      "collected": {
+        "method": "offline",
+        "amount": 236,
+        "at": "2026-12-08T14:10:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-08T10:04:21.147Z",
+      "updatedAt": "2026-12-08T14:10:21.147Z",
+      "_id": "818335b73d3e23df6a993d58"
+    },
+    {
+      "trackingNumber": "100000028",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Keti",
+        "lastName": "Maisuradze",
+        "phone": "585252885",
+        "address": "Chavchavadze Ave 81, apt 27",
+        "zoneId": "9315d443da6df27cc494be15"
+      },
+      "paymentType": "cod",
+      "codAmount": 154,
+      "feePayer": "recipient",
+      "tariff": 10,
+      "recipientPays": 164,
+      "senderReceives": 154,
+      "notify": "none",
+      "viaHub": true,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-04T14:08:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-04T15:20:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-04T16:50:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-04T18:11:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-04T19:33:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-04T20:17:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "deliveredAt": "2026-12-04T20:17:21.147Z",
+      "collected": {
+        "method": "card",
+        "amount": 164,
+        "at": "2026-12-04T20:17:21.147Z",
+        "courierId": "e062947ea658e08f3abd8bbc"
+      },
+      "createdAt": "2026-12-04T13:04:21.147Z",
+      "updatedAt": "2026-12-04T20:17:21.147Z",
+      "_id": "4dabf56b3a1ad8bd1e8e36cb"
+    },
+    {
+      "trackingNumber": "100000029",
+      "senderUserId": "e2b39c6bba1d1acf4259cce6",
+      "isGuest": false,
+      "sender": {
+        "firstName": "Ana",
+        "lastName": "Gamgzavni",
+        "phone": "599123456",
+        "address": "Abashidze St 80",
+        "zoneId": "16a9a81fddc355de21d4c4bf"
+      },
+      "recipient": {
+        "firstName": "Mariam",
+        "lastName": "Beridze",
+        "phone": "562770009",
+        "address": "Chavchavadze Ave 83, apt 43",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "description": "Headphones",
+      "paymentType": "prepaid",
+      "codAmount": 0,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 0,
+      "senderReceives": -5,
+      "notify": "sms",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-02T13:12:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-02T13:57:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-02T14:14:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-02T14:42:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-02T16:04:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "deliveredAt": "2026-12-02T16:04:21.147Z",
+      "createdAt": "2026-12-02T12:04:21.147Z",
+      "updatedAt": "2026-12-02T16:04:21.147Z",
+      "_id": "6fa245cc54978cf2c59a4fbc"
+    },
+    {
+      "trackingNumber": "100000030",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Keti",
+        "lastName": "Kvaratskhelia",
+        "phone": "584378614",
+        "address": "Tamar Mepe Ave 74, apt 2",
+        "zoneId": "32f50829b2ad25e2d1b07394"
+      },
+      "description": "Dress",
+      "paymentType": "cod",
+      "codAmount": 248,
+      "feePayer": "recipient",
+      "tariff": 10,
+      "recipientPays": 258,
+      "senderReceives": 248,
+      "notify": "none",
+      "viaHub": true,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-04T15:31:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-04T16:08:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-04T17:35:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-04T17:50:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-04T18:14:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-04T19:06:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "deliveredAt": "2026-12-04T19:06:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 258,
+        "at": "2026-12-04T19:06:21.147Z",
+        "courierId": "e062947ea658e08f3abd8bbc"
+      },
+      "createdAt": "2026-12-04T14:04:21.147Z",
+      "updatedAt": "2026-12-04T19:06:21.147Z",
+      "_id": "0162ecd223cb809aab0938f7"
+    },
+    {
+      "trackingNumber": "100000031",
+      "senderUserId": "e2b39c6bba1d1acf4259cce6",
+      "isGuest": false,
+      "sender": {
+        "firstName": "Ana",
+        "lastName": "Gamgzavni",
+        "phone": "599123456",
+        "address": "Pekini St 58",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Davit",
+        "lastName": "Lomidze",
+        "phone": "550182950",
+        "address": "Chavchavadze Ave 79, apt 4",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "description": "Perfume",
+      "paymentType": "cod",
+      "codAmount": 230,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 230,
+      "senderReceives": 225,
+      "notify": "none",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-01T14:46:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-01T16:01:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-01T17:00:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-01T18:13:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-01T19:43:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "deliveredAt": "2026-12-01T19:43:21.147Z",
+      "collected": {
+        "method": "card",
+        "amount": 230,
+        "at": "2026-12-01T19:43:21.147Z",
+        "courierId": "0ba5e564140e15595935dca8"
+      },
+      "createdAt": "2026-12-01T14:04:21.147Z",
+      "updatedAt": "2026-12-01T19:43:21.147Z",
+      "_id": "cb06a27a70783e7bb12498d9"
+    },
+    {
+      "trackingNumber": "100000032",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Elene",
+        "lastName": "Maisuradze",
+        "phone": "571597012",
+        "address": "Tsereteli Ave 37, apt 17",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "description": "Dress",
+      "paymentType": "prepaid",
+      "codAmount": 0,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 0,
+      "senderReceives": -5,
+      "notify": "none",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-06T13:37:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-06T14:27:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-06T14:43:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-06T15:07:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-06T15:23:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-06T15:23:21.147Z",
+      "createdAt": "2026-12-06T13:04:21.147Z",
+      "updatedAt": "2026-12-06T15:23:21.147Z",
+      "_id": "841a7124e85ac2ab2c9e43e1"
+    },
+    {
+      "trackingNumber": "100000033",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Elene",
+        "lastName": "Beridze",
+        "phone": "588603756",
+        "address": "Vazha-Pshavela Ave 25, apt 19",
+        "zoneId": "16a9a81fddc355de21d4c4bf"
+      },
+      "description": "Kids toys",
+      "paymentType": "cod",
+      "codAmount": 81,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 81,
+      "senderReceives": 76,
+      "notify": "none",
+      "viaHub": false,
+      "status": "RETURNED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-11T09:43:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-11T10:00:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-11T11:21:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-11T12:23:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "FAILED",
+          "at": "2026-12-11T13:23:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8",
+          "note": "Wrong address"
+        },
+        {
+          "status": "RETURNED",
+          "at": "2026-12-11T13:45:21.147Z",
+          "byUserId": "d94a6a89709ca31a8755bfe2"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "failReason": "Wrong address",
+      "createdAt": "2026-12-11T09:04:21.147Z",
+      "updatedAt": "2026-12-11T13:45:21.147Z",
+      "_id": "d281d2b10aa414e52ccdaec1"
+    },
+    {
+      "trackingNumber": "100000034",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Ketevan",
+        "lastName": "Lomidze",
+        "phone": "553443812",
+        "address": "Gorgiladze St 97, apt 56",
+        "zoneId": "63581809ad77756bc018bfba"
+      },
+      "description": "Cosmetics set",
+      "paymentType": "cod",
+      "codAmount": 138,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 138,
+      "senderReceives": 133,
+      "notify": "sms",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-04T15:57:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-04T16:45:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-04T17:33:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-04T18:49:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-04T19:16:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-04T19:16:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 138,
+        "at": "2026-12-04T19:16:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-04T15:04:21.147Z",
+      "updatedAt": "2026-12-04T19:16:21.147Z",
+      "_id": "2306ec4d1547f959d81091f4"
+    },
+    {
+      "trackingNumber": "100000035",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Saba",
+        "lastName": "Lomidze",
+        "phone": "558138304",
+        "address": "Rustaveli Ave 89, apt 56",
+        "zoneId": "3f028a596a216e1e8c56ee03"
+      },
+      "description": "Phone case",
+      "paymentType": "prepaid",
+      "codAmount": 0,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 0,
+      "senderReceives": -5,
+      "notify": "sms",
+      "viaHub": false,
+      "status": "RETURNED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-03T10:39:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-03T11:17:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-03T12:43:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-03T13:35:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "FAILED",
+          "at": "2026-12-03T14:01:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8",
+          "note": "Recipient refused the parcel"
+        },
+        {
+          "status": "RETURNED",
+          "at": "2026-12-03T15:01:21.147Z",
+          "byUserId": "d94a6a89709ca31a8755bfe2"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "failReason": "Recipient refused the parcel",
+      "createdAt": "2026-12-03T10:04:21.147Z",
+      "updatedAt": "2026-12-03T15:01:21.147Z",
+      "_id": "953d94849507e370cd10bb85"
+    },
+    {
+      "trackingNumber": "100000036",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Saba",
+        "lastName": "Dolidze",
+        "phone": "554796447",
+        "address": "Paliashvili St 61, apt 3",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "description": "Books",
+      "paymentType": "cod",
+      "codAmount": 98,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 98,
+      "senderReceives": 93,
+      "notify": "sms",
+      "viaHub": false,
+      "status": "FAILED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-06T09:30:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-06T10:57:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-06T11:24:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-06T11:49:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "FAILED",
+          "at": "2026-12-06T13:13:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9",
+          "note": "Recipient did not answer the phone"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "failReason": "Recipient did not answer the phone",
+      "createdAt": "2026-12-06T09:04:21.147Z",
+      "updatedAt": "2026-12-06T13:13:21.147Z",
+      "_id": "93d6818b2eaacc808b1c9ecf"
+    },
+    {
+      "trackingNumber": "100000037",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Nino",
+        "lastName": "Beridze",
+        "phone": "588997130",
+        "address": "Tsereteli Ave 119, apt 25",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "description": "Watch",
+      "paymentType": "cod",
+      "codAmount": 191,
+      "feePayer": "recipient",
+      "tariff": 5,
+      "recipientPays": 196,
+      "senderReceives": 191,
+      "notify": "none",
+      "viaHub": false,
+      "status": "CANCELLED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-11T17:25:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-11T17:44:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "CANCELLED",
+          "at": "2026-12-11T18:12:21.147Z"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-11T16:04:21.147Z",
+      "updatedAt": "2026-12-11T18:12:21.147Z",
+      "_id": "06fa89f2c4026bc149fb3723"
+    },
+    {
+      "trackingNumber": "100000038",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Saba",
+        "lastName": "Kapanadze",
+        "phone": "550507455",
+        "address": "Chavchavadze Ave 39, apt 27",
+        "zoneId": "867365aee10f26dcd6ca4567"
+      },
+      "description": "Phone case",
+      "paymentType": "cod",
+      "codAmount": 234,
+      "feePayer": "recipient",
+      "tariff": 5,
+      "recipientPays": 239,
+      "senderReceives": 234,
+      "notify": "none",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-10T16:28:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-10T17:27:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-10T17:48:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-10T18:48:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-10T19:28:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-10T19:28:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 239,
+        "at": "2026-12-10T19:28:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-10T16:04:21.147Z",
+      "updatedAt": "2026-12-10T19:28:21.147Z",
+      "_id": "3f8d1e7a1e7766c5ec33fb28"
+    },
+    {
+      "trackingNumber": "100000039",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Nika",
+        "lastName": "Lomidze",
+        "phone": "557856389",
+        "address": "Pekini St 11, apt 34",
+        "zoneId": "3d90ce3496d1ff782ea2a904"
+      },
+      "paymentType": "cod",
+      "codAmount": 73,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 73,
+      "senderReceives": 68,
+      "notify": "none",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-07T10:39:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-07T12:03:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-07T13:07:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-07T13:51:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-07T14:27:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-07T14:27:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 73,
+        "at": "2026-12-07T14:27:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-07T10:04:21.147Z",
+      "updatedAt": "2026-12-07T14:27:21.147Z",
+      "_id": "15f21affa4ce9450d75015e4"
+    },
+    {
+      "trackingNumber": "100000040",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Luka",
+        "lastName": "Beridze",
+        "phone": "561688614",
+        "address": "Chavchavadze Ave 29, apt 50",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "description": "Kids toys",
+      "paymentType": "cod",
+      "codAmount": 27,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 27,
+      "senderReceives": 22,
+      "notify": "sms",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-12T16:08:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-12T16:21:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-12T17:27:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-12T18:14:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-12T18:31:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-12T18:31:21.147Z",
+      "collected": {
+        "method": "offline",
+        "amount": 27,
+        "at": "2026-12-12T18:31:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-12T15:04:21.147Z",
+      "updatedAt": "2026-12-12T18:31:21.147Z",
+      "_id": "8631a317a13382908d9ecee2"
+    },
+    {
+      "trackingNumber": "100000041",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Keti",
+        "lastName": "Dolidze",
+        "phone": "587334936",
+        "address": "Rustaveli Ave 74, apt 1",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "description": "Phone case",
+      "paymentType": "cod",
+      "codAmount": 63,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 63,
+      "senderReceives": 58,
+      "notify": "email",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-07T11:56:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-07T13:01:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-07T13:19:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-07T13:37:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-07T14:27:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "deliveredAt": "2026-12-07T14:27:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 63,
+        "at": "2026-12-07T14:27:21.147Z",
+        "courierId": "0ba5e564140e15595935dca8"
+      },
+      "createdAt": "2026-12-07T11:04:21.147Z",
+      "updatedAt": "2026-12-07T14:27:21.147Z",
+      "_id": "0215e9a38d75f36494bb1c1e"
+    },
+    {
+      "trackingNumber": "100000042",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Luka",
+        "lastName": "Jgharkava",
+        "phone": "585258861",
+        "address": "Agmashenebeli Ave 117, apt 43",
+        "zoneId": "3f028a596a216e1e8c56ee03"
+      },
+      "description": "Phone case",
+      "paymentType": "cod",
+      "codAmount": 116,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 116,
+      "senderReceives": 111,
+      "notify": "email",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-07T12:45:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-07T14:11:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-07T14:21:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-07T15:04:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-07T16:07:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "deliveredAt": "2026-12-07T16:07:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 116,
+        "at": "2026-12-07T16:07:21.147Z",
+        "courierId": "0ba5e564140e15595935dca8"
+      },
+      "createdAt": "2026-12-07T12:04:21.147Z",
+      "updatedAt": "2026-12-07T16:07:21.147Z",
+      "_id": "0c0cb87045eea55ac2cf5187"
+    },
+    {
+      "trackingNumber": "100000043",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Mariam",
+        "lastName": "Tsiklauri",
+        "phone": "599189668",
+        "address": "Gorgiladze St 44, apt 4",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "paymentType": "prepaid",
+      "codAmount": 0,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 0,
+      "senderReceives": -5,
+      "notify": "none",
+      "viaHub": false,
+      "status": "FAILED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-12T13:00:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-12T13:54:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-12T14:54:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-12T16:22:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "FAILED",
+          "at": "2026-12-12T17:46:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8",
+          "note": "Wrong address"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "failReason": "Wrong address",
+      "createdAt": "2026-12-12T12:04:21.147Z",
+      "updatedAt": "2026-12-12T17:46:21.147Z",
+      "_id": "d94ab035a72f14626ee16e26"
+    },
+    {
+      "trackingNumber": "100000044",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Nino",
+        "lastName": "Kvaratskhelia",
+        "phone": "550455266",
+        "address": "Vazha-Pshavela Ave 11, apt 8",
+        "zoneId": "3d90ce3496d1ff782ea2a904"
+      },
+      "description": "Books",
+      "paymentType": "prepaid",
+      "codAmount": 0,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 0,
+      "senderReceives": -5,
+      "notify": "email",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-06T14:28:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-06T14:56:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-06T15:22:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-06T16:08:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-06T17:06:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-06T17:06:21.147Z",
+      "createdAt": "2026-12-06T14:04:21.147Z",
+      "updatedAt": "2026-12-06T17:06:21.147Z",
+      "_id": "a64547c50738634d12ebefac"
+    },
+    {
+      "trackingNumber": "100000045",
+      "senderUserId": "e2b39c6bba1d1acf4259cce6",
+      "isGuest": false,
+      "sender": {
+        "firstName": "Ana",
+        "lastName": "Gamgzavni",
+        "phone": "599123456",
+        "address": "Tsereteli Ave 110",
+        "zoneId": "3d90ce3496d1ff782ea2a904"
+      },
+      "recipient": {
+        "firstName": "Levan",
+        "lastName": "Gelashvili",
+        "phone": "596579384",
+        "address": "Kazbegi Ave 54, apt 47",
+        "zoneId": "3d90ce3496d1ff782ea2a904"
+      },
+      "description": "Cosmetics set",
+      "paymentType": "cod",
+      "codAmount": 154,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 154,
+      "senderReceives": 149,
+      "notify": "none",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-02T11:09:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-02T12:14:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-02T13:41:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-02T14:22:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-02T14:33:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-02T14:33:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 154,
+        "at": "2026-12-02T14:33:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-02T10:04:21.147Z",
+      "updatedAt": "2026-12-02T14:33:21.147Z",
+      "_id": "d38bcc251a5a8ccc84daf9d7"
+    },
+    {
+      "trackingNumber": "100000046",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Luka",
+        "lastName": "Kapanadze",
+        "phone": "598935531",
+        "address": "Pekini St 80, apt 15",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "description": "Headphones",
+      "paymentType": "cod",
+      "codAmount": 91,
+      "feePayer": "recipient",
+      "tariff": 5,
+      "recipientPays": 96,
+      "senderReceives": 91,
+      "notify": "email",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-08T17:15:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-08T17:59:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-08T19:00:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-08T19:16:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-08T20:10:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-08T20:10:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 96,
+        "at": "2026-12-08T20:10:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-08T16:04:21.147Z",
+      "updatedAt": "2026-12-08T20:10:21.147Z",
+      "_id": "090232c49fbea7ffbfbaab91"
+    },
+    {
+      "trackingNumber": "100000047",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Ana",
+        "lastName": "Kapanadze",
+        "phone": "569277086",
+        "address": "Chavchavadze Ave 29, apt 20",
+        "zoneId": "867365aee10f26dcd6ca4567"
+      },
+      "description": "Books",
+      "paymentType": "cod",
+      "codAmount": 226,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 226,
+      "senderReceives": 221,
+      "notify": "none",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-10T11:30:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-10T12:59:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-10T13:41:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-10T14:51:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-10T15:49:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-10T15:49:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 226,
+        "at": "2026-12-10T15:49:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-10T11:04:21.147Z",
+      "updatedAt": "2026-12-10T15:49:21.147Z",
+      "_id": "7a606579132f956aef490996"
+    },
+    {
+      "trackingNumber": "100000048",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Luka",
+        "lastName": "Lomidze",
+        "phone": "551508428",
+        "address": "Kazbegi Ave 30, apt 18",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "description": "Perfume",
+      "paymentType": "cod",
+      "codAmount": 32,
+      "feePayer": "recipient",
+      "tariff": 5,
+      "recipientPays": 37,
+      "senderReceives": 32,
+      "notify": "email",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-12T12:24:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-12T13:47:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-12T15:06:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-12T15:54:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-12T17:22:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "deliveredAt": "2026-12-12T17:22:21.147Z",
+      "collected": {
+        "method": "offline",
+        "amount": 37,
+        "at": "2026-12-12T17:22:21.147Z",
+        "courierId": "0ba5e564140e15595935dca8"
+      },
+      "createdAt": "2026-12-12T12:04:21.147Z",
+      "updatedAt": "2026-12-12T17:22:21.147Z",
+      "_id": "9d84de9b26b0a23780619eec"
+    },
+    {
+      "trackingNumber": "100000049",
+      "isGuest": true,
+      "sender": {
+        "firstName": "Ana",
+        "lastName": "Jgharkava",
+        "phone": "561390545",
+        "address": "Kostava St 49",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Zura",
+        "lastName": "Khutsishvili",
+        "phone": "582932628",
+        "address": "Abashidze St 54, apt 26",
+        "zoneId": "c77459a5e4d18d5c2f6c39df"
+      },
+      "description": "Kids toys",
+      "paymentType": "prepaid",
+      "codAmount": 0,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 0,
+      "senderReceives": -10,
+      "notify": "none",
+      "viaHub": true,
+      "status": "FAILED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-01T10:47:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-01T12:02:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-01T12:59:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-01T13:49:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-01T14:41:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "FAILED",
+          "at": "2026-12-01T14:55:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc",
+          "note": "Recipient did not answer the phone"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "failReason": "Recipient did not answer the phone",
+      "createdAt": "2026-12-01T10:04:21.147Z",
+      "updatedAt": "2026-12-01T14:55:21.147Z",
+      "_id": "cc06faa5c0e69b9b404d57e2"
+    },
+    {
+      "trackingNumber": "100000050",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Levan",
+        "lastName": "Abashidze",
+        "phone": "579735782",
+        "address": "Abashidze St 26, apt 34",
+        "zoneId": "16a9a81fddc355de21d4c4bf"
+      },
+      "description": "Cosmetics set",
+      "paymentType": "cod",
+      "codAmount": 249,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 249,
+      "senderReceives": 244,
+      "notify": "sms",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-03T11:07:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-03T12:23:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-03T13:21:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-03T13:55:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-03T14:27:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-03T14:27:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 249,
+        "at": "2026-12-03T14:27:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-03T10:04:21.147Z",
+      "updatedAt": "2026-12-03T14:27:21.147Z",
+      "_id": "a9fd85ace6347d6df3935396"
+    },
+    {
+      "trackingNumber": "100000051",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Ketevan",
+        "lastName": "Khutsishvili",
+        "phone": "592936579",
+        "address": "Agmashenebeli Ave 67, apt 47",
+        "zoneId": "26deaf4833251340814917ab"
+      },
+      "description": "Dress",
+      "paymentType": "cod",
+      "codAmount": 217,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 217,
+      "senderReceives": 207,
+      "notify": "sms",
+      "viaHub": true,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-01T11:47:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-01T13:08:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-01T13:51:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-01T14:04:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-01T15:33:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-01T16:36:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "deliveredAt": "2026-12-01T16:36:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 217,
+        "at": "2026-12-01T16:36:21.147Z",
+        "courierId": "e062947ea658e08f3abd8bbc"
+      },
+      "createdAt": "2026-12-01T11:04:21.147Z",
+      "updatedAt": "2026-12-01T16:36:21.147Z",
+      "_id": "e2f5c22136bf2b92d188219e"
+    },
+    {
+      "trackingNumber": "100000052",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Keti",
+        "lastName": "Gelashvili",
+        "phone": "559949051",
+        "address": "Gorgiladze St 98, apt 6",
+        "zoneId": "867365aee10f26dcd6ca4567"
+      },
+      "description": "Books",
+      "paymentType": "cod",
+      "codAmount": 58,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 58,
+      "senderReceives": 53,
+      "notify": "sms",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-07T16:23:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-07T17:35:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-07T18:13:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-07T19:08:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-07T19:23:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-07T19:23:21.147Z",
+      "collected": {
+        "method": "offline",
+        "amount": 58,
+        "at": "2026-12-07T19:23:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-07T16:04:21.147Z",
+      "updatedAt": "2026-12-07T19:23:21.147Z",
+      "_id": "b05b742f94f7d3afb5397207"
+    },
+    {
+      "trackingNumber": "100000053",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Ana",
+        "lastName": "Gelashvili",
+        "phone": "571306015",
+        "address": "Kazbegi Ave 69, apt 22",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "description": "Books",
+      "paymentType": "cod",
+      "codAmount": 245,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 245,
+      "senderReceives": 240,
+      "notify": "email",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-10T10:19:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-10T11:38:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-10T12:51:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-10T13:49:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-10T15:02:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveredAt": "2026-12-10T15:02:21.147Z",
+      "collected": {
+        "method": "card",
+        "amount": 245,
+        "at": "2026-12-10T15:02:21.147Z",
+        "courierId": "dcab43ba5ae85f7280a4c0a9"
+      },
+      "createdAt": "2026-12-10T10:04:21.147Z",
+      "updatedAt": "2026-12-10T15:02:21.147Z",
+      "_id": "ab8e62f51c1fab0c3d309ac2"
+    },
+    {
+      "trackingNumber": "100000054",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Tamar",
+        "lastName": "Jgharkava",
+        "phone": "562949273",
+        "address": "Kostava St 23, apt 5",
+        "zoneId": "c77459a5e4d18d5c2f6c39df"
+      },
+      "description": "Cosmetics set",
+      "paymentType": "cod",
+      "codAmount": 171,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 171,
+      "senderReceives": 161,
+      "notify": "email",
+      "viaHub": true,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-11T10:21:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-11T11:21:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-11T12:43:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-11T13:52:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-11T14:47:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-11T15:59:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "deliveredAt": "2026-12-11T15:59:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 171,
+        "at": "2026-12-11T15:59:21.147Z",
+        "courierId": "e062947ea658e08f3abd8bbc"
+      },
+      "createdAt": "2026-12-11T10:04:21.147Z",
+      "updatedAt": "2026-12-11T15:59:21.147Z",
+      "_id": "c408f97f8349fe1fa0778c0f"
+    },
+    {
+      "trackingNumber": "100000055",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Nino",
+        "lastName": "Jgharkava",
+        "phone": "588325310",
+        "address": "Gorgiladze St 43, apt 12",
+        "zoneId": "58328b9b0f8dd59b62ffef15"
+      },
+      "description": "Dress",
+      "paymentType": "cod",
+      "codAmount": 152,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 152,
+      "senderReceives": 142,
+      "notify": "none",
+      "viaHub": true,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-11T16:43:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-11T17:37:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-11T18:53:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-11T19:57:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-11T20:26:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-11T21:06:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "deliveredAt": "2026-12-11T21:06:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 152,
+        "at": "2026-12-11T21:06:21.147Z",
+        "courierId": "e062947ea658e08f3abd8bbc"
+      },
+      "createdAt": "2026-12-11T16:04:21.147Z",
+      "updatedAt": "2026-12-11T21:06:21.147Z",
+      "_id": "7ff9cff00d4b989a412319d8"
+    },
+    {
+      "trackingNumber": "100000056",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222334",
+        "address": "Paliashvili St 44",
+        "zoneId": "1d37ee8cac3c14e78263ac9c"
+      },
+      "recipient": {
+        "firstName": "Salome",
+        "lastName": "Khutsishvili",
+        "phone": "576370592",
+        "address": "Pekini St 60, apt 60",
+        "zoneId": "44b60070f0c359b160a6c10e"
+      },
+      "description": "Books",
+      "paymentType": "cod",
+      "codAmount": 203,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 203,
+      "senderReceives": 198,
+      "notify": "none",
+      "viaHub": false,
+      "status": "CANCELLED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-01T13:28:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-01T14:24:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "CANCELLED",
+          "at": "2026-12-01T15:06:21.147Z"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-01T13:04:21.147Z",
+      "updatedAt": "2026-12-01T15:06:21.147Z",
+      "_id": "1ebe3881507ff5d8c6ce93b6"
+    },
+    {
+      "trackingNumber": "100000057",
+      "isGuest": true,
+      "shopName": "Instagram: nini_store",
+      "sender": {
+        "firstName": "Ketevan",
+        "lastName": "Khutsishvili",
+        "phone": "566777600",
+        "address": "Kazbegi Ave 79",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "recipient": {
+        "firstName": "Keti",
+        "lastName": "Kvaratskhelia",
+        "phone": "583736182",
+        "address": "Vazha-Pshavela Ave 97, apt 39",
+        "zoneId": "32f50829b2ad25e2d1b07394"
+      },
+      "description": "Headphones",
+      "paymentType": "cod",
+      "codAmount": 74,
+      "feePayer": "recipient",
+      "tariff": 10,
+      "recipientPays": 84,
+      "senderReceives": 74,
+      "notify": "sms",
+      "viaHub": true,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-12T11:22:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-12T12:35:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-12T13:47:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-12T14:50:21.147Z",
+          "byUserId": "dcab43ba5ae85f7280a4c0a9"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-12T15:05:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-12T15:49:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "deliveredAt": "2026-12-12T15:49:21.147Z",
+      "collected": {
+        "method": "card",
+        "amount": 84,
+        "at": "2026-12-12T15:49:21.147Z",
+        "courierId": "e062947ea658e08f3abd8bbc"
+      },
+      "createdAt": "2026-12-12T10:04:21.147Z",
+      "updatedAt": "2026-12-12T15:49:21.147Z",
+      "_id": "c8c53d31f27429bf816aab40"
+    },
+    {
+      "trackingNumber": "100000058",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Irakli",
+        "lastName": "Beridze",
+        "phone": "594163628",
+        "address": "Kazbegi Ave 66, apt 60",
+        "zoneId": "867365aee10f26dcd6ca4567"
+      },
+      "paymentType": "cod",
+      "codAmount": 242,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 242,
+      "senderReceives": 237,
+      "notify": "sms",
+      "viaHub": false,
+      "status": "RETURNED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-05T11:20:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-05T11:57:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-05T12:34:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-05T14:00:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "FAILED",
+          "at": "2026-12-05T14:49:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8",
+          "note": "Recipient refused the parcel"
+        },
+        {
+          "status": "RETURNED",
+          "at": "2026-12-05T15:43:21.147Z",
+          "byUserId": "d94a6a89709ca31a8755bfe2"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "failReason": "Recipient refused the parcel",
+      "createdAt": "2026-12-05T11:04:21.147Z",
+      "updatedAt": "2026-12-05T15:43:21.147Z",
+      "_id": "dddbdcd246136545afac7afe"
+    },
+    {
+      "trackingNumber": "100000059",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Davit",
+        "lastName": "Kapanadze",
+        "phone": "594277689",
+        "address": "Rustaveli Ave 37, apt 43",
+        "zoneId": "4d9c56d6c6078a93579c60d1"
+      },
+      "description": "Phone case",
+      "paymentType": "cod",
+      "codAmount": 202,
+      "feePayer": "sender",
+      "tariff": 10,
+      "recipientPays": 202,
+      "senderReceives": 192,
+      "notify": "none",
+      "viaHub": true,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-02T10:24:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-02T11:22:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-02T12:41:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "AT_HUB",
+          "at": "2026-12-02T13:17:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-02T13:34:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-02T14:14:21.147Z",
+          "byUserId": "e062947ea658e08f3abd8bbc"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "e062947ea658e08f3abd8bbc",
+      "deliveredAt": "2026-12-02T14:14:21.147Z",
+      "collected": {
+        "method": "offline",
+        "amount": 202,
+        "at": "2026-12-02T14:14:21.147Z",
+        "courierId": "e062947ea658e08f3abd8bbc"
+      },
+      "createdAt": "2026-12-02T09:04:21.147Z",
+      "updatedAt": "2026-12-02T14:14:21.147Z",
+      "_id": "2e8ce5b625fa5cc5f5beab44"
+    },
+    {
+      "trackingNumber": "100000060",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Salome",
+        "lastName": "Chkheidze",
+        "phone": "560447349",
+        "address": "Gorgiladze St 8, apt 46",
+        "zoneId": "44b60070f0c359b160a6c10e"
+      },
+      "description": "Kids toys",
+      "paymentType": "cod",
+      "codAmount": 92,
+      "feePayer": "recipient",
+      "tariff": 5,
+      "recipientPays": 97,
+      "senderReceives": 92,
+      "notify": "none",
+      "viaHub": false,
+      "status": "CANCELLED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-04T13:03:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-04T13:51:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "CANCELLED",
+          "at": "2026-12-04T15:16:21.147Z"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-04T12:04:21.147Z",
+      "updatedAt": "2026-12-04T15:16:21.147Z",
+      "_id": "f9084e059844e3e1559da280"
+    },
+    {
+      "trackingNumber": "100000061",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Luka",
+        "lastName": "Tsiklauri",
+        "phone": "560403810",
+        "address": "Tsereteli Ave 7, apt 49",
+        "zoneId": "0e6d1a73227de19335345bc6"
+      },
+      "description": "Watch",
+      "paymentType": "cod",
+      "codAmount": 15,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 15,
+      "senderReceives": 10,
+      "notify": "email",
+      "viaHub": false,
+      "status": "CANCELLED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-04T15:32:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-04T16:10:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "CANCELLED",
+          "at": "2026-12-04T17:40:21.147Z"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "createdAt": "2026-12-04T15:04:21.147Z",
+      "updatedAt": "2026-12-04T17:40:21.147Z",
+      "_id": "ac7d0d16836ed418a1da8269"
+    },
+    {
+      "trackingNumber": "100000062",
+      "isGuest": true,
+      "sender": {
+        "firstName": "Tamar",
+        "lastName": "Khutsishvili",
+        "phone": "591335228",
+        "address": "Abashidze St 15",
+        "zoneId": "16a9a81fddc355de21d4c4bf"
+      },
+      "recipient": {
+        "firstName": "Ketevan",
+        "lastName": "Jgharkava",
+        "phone": "588161426",
+        "address": "Pekini St 90, apt 29",
+        "zoneId": "3d90ce3496d1ff782ea2a904"
+      },
+      "description": "Bag",
+      "paymentType": "cod",
+      "codAmount": 36,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 36,
+      "senderReceives": 31,
+      "notify": "none",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-10T11:15:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-10T11:28:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-10T11:46:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-10T12:01:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-10T13:19:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "deliveredAt": "2026-12-10T13:19:21.147Z",
+      "collected": {
+        "method": "cash",
+        "amount": 36,
+        "at": "2026-12-10T13:19:21.147Z",
+        "courierId": "0ba5e564140e15595935dca8"
+      },
+      "createdAt": "2026-12-10T10:04:21.147Z",
+      "updatedAt": "2026-12-10T13:19:21.147Z",
+      "_id": "35894c8668a6356965e314ad"
+    },
+    {
+      "trackingNumber": "100000063",
+      "companyId": "f20a71a802fc3a40a3a6c416",
+      "isGuest": false,
+      "shopName": "Demo Shop",
+      "sender": {
+        "firstName": "Luka",
+        "lastName": "Maghazia",
+        "phone": "577222333",
+        "address": "Kazbegi Ave 10",
+        "zoneId": "195fa51ae280196202c684ba"
+      },
+      "recipient": {
+        "firstName": "Zura",
+        "lastName": "Dolidze",
+        "phone": "564624410",
+        "address": "Chavchavadze Ave 35, apt 51",
+        "zoneId": "16a9a81fddc355de21d4c4bf"
+      },
+      "description": "Watch",
+      "paymentType": "cod",
+      "codAmount": 225,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 225,
+      "senderReceives": 220,
+      "notify": "none",
+      "viaHub": false,
+      "status": "CANCELLED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-03T10:25:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-03T11:43:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "CANCELLED",
+          "at": "2026-12-03T12:35:21.147Z"
+        }
+      ],
+      "pickupCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "deliveryCourierId": "dcab43ba5ae85f7280a4c0a9",
+      "createdAt": "2026-12-03T09:04:21.147Z",
+      "updatedAt": "2026-12-03T12:35:21.147Z",
+      "_id": "85f2a789a63d16cd400c07c5"
+    },
+    {
+      "trackingNumber": "100000064",
+      "companyId": "c232ad387303440d8ea8a8ca",
+      "isGuest": false,
+      "shopName": "Tbilisi Fashion",
+      "sender": {
+        "firstName": "Tako",
+        "lastName": "Fashion",
+        "phone": "558444555",
+        "address": "Tsereteli Ave 116",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "recipient": {
+        "firstName": "Zura",
+        "lastName": "Maisuradze",
+        "phone": "563722475",
+        "address": "Vazha-Pshavela Ave 25, apt 53",
+        "zoneId": "dd7064f55c0ec30b3ee84ef4"
+      },
+      "description": "Shoes",
+      "paymentType": "cod",
+      "codAmount": 102,
+      "feePayer": "sender",
+      "tariff": 5,
+      "recipientPays": 102,
+      "senderReceives": 97,
+      "notify": "none",
+      "viaHub": false,
+      "status": "DELIVERED",
+      "statusHistory": [
+        {
+          "status": "CREATED",
+          "at": "2026-12-05T12:30:21.147Z"
+        },
+        {
+          "status": "PICKUP_ASSIGNED",
+          "at": "2026-12-05T13:11:21.147Z",
+          "note": "auto"
+        },
+        {
+          "status": "PICKED_UP",
+          "at": "2026-12-05T14:33:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "OUT_FOR_DELIVERY",
+          "at": "2026-12-05T15:44:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        },
+        {
+          "status": "DELIVERED",
+          "at": "2026-12-05T16:23:21.147Z",
+          "byUserId": "0ba5e564140e15595935dca8"
+        }
+      ],
+      "pickupCourierId": "0ba5e564140e15595935dca8",
+      "deliveryCourierId": "0ba5e564140e15595935dca8",
+      "deliveredAt": "2026-12-05T16:23:21.147Z",
+      "collected": {
+        "method": "card",
+        "amount": 102,
+        "at": "2026-12-05T16:23:21.147Z",
+        "courierId": "0ba5e564140e15595935dca8"
+      },
+      "createdAt": "2026-12-05T11:04:21.147Z",
+      "updatedAt": "2026-12-05T16:23:21.147Z",
+      "_id": "ced889dc0b1654c547cc7e15"
+    }
+  ],
+  "ledger": [
+    {
+      "accountKey": "company:c232ad387303440d8ea8a8ca",
+      "accountName": "Tbilisi Fashion",
+      "type": "delivery",
+      "amount": 45,
+      "parcelId": "c829bc52953d33745662e983",
+      "note": "#100000002",
+      "createdAt": "2026-12-14T16:57:21.147Z",
+      "_id": "8e634c0f570dfbf46e7bc468"
+    },
+    {
+      "accountKey": "user:e2b39c6bba1d1acf4259cce6",
+      "accountName": "Ana Gamgzavni",
+      "type": "delivery",
+      "amount": 167,
+      "parcelId": "faf4e1b53a46e7910d76efda",
+      "note": "#100000025",
+      "createdAt": "2026-12-09T15:38:21.147Z",
+      "_id": "4cba9fff79c2f540db7c639d"
+    },
+    {
+      "accountKey": "user:e2b39c6bba1d1acf4259cce6",
+      "accountName": "Ana Gamgzavni",
+      "type": "delivery",
+      "amount": 112,
+      "parcelId": "d2c434ccb94c782740768ad5",
+      "note": "#100000026",
+      "createdAt": "2026-12-10T14:56:21.147Z",
+      "_id": "641793f670d4e6e0c33d921f"
+    },
+    {
+      "accountKey": "user:e2b39c6bba1d1acf4259cce6",
+      "accountName": "Ana Gamgzavni",
+      "type": "delivery",
+      "amount": 231,
+      "parcelId": "818335b73d3e23df6a993d58",
+      "note": "#100000027",
+      "createdAt": "2026-12-08T14:10:21.147Z",
+      "_id": "d83e92c8952183d02cd622a9"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 154,
+      "parcelId": "4dabf56b3a1ad8bd1e8e36cb",
+      "note": "#100000028",
+      "createdAt": "2026-12-04T20:17:21.147Z",
+      "_id": "8576a8a1cfae98a52edaf7ad"
+    },
+    {
+      "accountKey": "user:e2b39c6bba1d1acf4259cce6",
+      "accountName": "Ana Gamgzavni",
+      "type": "delivery",
+      "amount": -5,
+      "parcelId": "6fa245cc54978cf2c59a4fbc",
+      "note": "#100000029",
+      "createdAt": "2026-12-02T16:04:21.147Z",
+      "_id": "af9919bc30daf36b4fb74247"
+    },
+    {
+      "accountKey": "company:c232ad387303440d8ea8a8ca",
+      "accountName": "Tbilisi Fashion",
+      "type": "delivery",
+      "amount": 248,
+      "parcelId": "0162ecd223cb809aab0938f7",
+      "note": "#100000030",
+      "createdAt": "2026-12-04T19:06:21.147Z",
+      "_id": "480ab5ed63883de22d09206f"
+    },
+    {
+      "accountKey": "user:e2b39c6bba1d1acf4259cce6",
+      "accountName": "Ana Gamgzavni",
+      "type": "delivery",
+      "amount": 225,
+      "parcelId": "cb06a27a70783e7bb12498d9",
+      "note": "#100000031",
+      "createdAt": "2026-12-01T19:43:21.147Z",
+      "_id": "17efbabe7f7cd761d80a94d3"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": -5,
+      "parcelId": "841a7124e85ac2ab2c9e43e1",
+      "note": "#100000032",
+      "createdAt": "2026-12-06T15:23:21.147Z",
+      "_id": "c1c12a406c3a96e5413f7c3a"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 133,
+      "parcelId": "2306ec4d1547f959d81091f4",
+      "note": "#100000034",
+      "createdAt": "2026-12-04T19:16:21.147Z",
+      "_id": "130060db945bf1b3aabbe945"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 234,
+      "parcelId": "3f8d1e7a1e7766c5ec33fb28",
+      "note": "#100000038",
+      "createdAt": "2026-12-10T19:28:21.147Z",
+      "_id": "de3387afbd61cee37638e9d2"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 68,
+      "parcelId": "15f21affa4ce9450d75015e4",
+      "note": "#100000039",
+      "createdAt": "2026-12-07T14:27:21.147Z",
+      "_id": "a645eea93765e5af48036973"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 22,
+      "parcelId": "8631a317a13382908d9ecee2",
+      "note": "#100000040",
+      "createdAt": "2026-12-12T18:31:21.147Z",
+      "_id": "d3b30eee633effbd1c7ef036"
+    },
+    {
+      "accountKey": "company:c232ad387303440d8ea8a8ca",
+      "accountName": "Tbilisi Fashion",
+      "type": "delivery",
+      "amount": 58,
+      "parcelId": "0215e9a38d75f36494bb1c1e",
+      "note": "#100000041",
+      "createdAt": "2026-12-07T14:27:21.147Z",
+      "_id": "82ea88ccc77d0f7397009157"
+    },
+    {
+      "accountKey": "company:c232ad387303440d8ea8a8ca",
+      "accountName": "Tbilisi Fashion",
+      "type": "delivery",
+      "amount": 111,
+      "parcelId": "0c0cb87045eea55ac2cf5187",
+      "note": "#100000042",
+      "createdAt": "2026-12-07T16:07:21.147Z",
+      "_id": "e3f570d173f7a8dfc8965a2c"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": -5,
+      "parcelId": "a64547c50738634d12ebefac",
+      "note": "#100000044",
+      "createdAt": "2026-12-06T17:06:21.147Z",
+      "_id": "07ee9f8ed975bcde750bdd94"
+    },
+    {
+      "accountKey": "user:e2b39c6bba1d1acf4259cce6",
+      "accountName": "Ana Gamgzavni",
+      "type": "delivery",
+      "amount": 149,
+      "parcelId": "d38bcc251a5a8ccc84daf9d7",
+      "note": "#100000045",
+      "createdAt": "2026-12-02T14:33:21.147Z",
+      "_id": "b2283881fcbe696c2fbac1ce"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 91,
+      "parcelId": "090232c49fbea7ffbfbaab91",
+      "note": "#100000046",
+      "createdAt": "2026-12-08T20:10:21.147Z",
+      "_id": "b8b56166a7466cfce38fccf1"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 221,
+      "parcelId": "7a606579132f956aef490996",
+      "note": "#100000047",
+      "createdAt": "2026-12-10T15:49:21.147Z",
+      "_id": "07e0081d721de48af202e56b"
+    },
+    {
+      "accountKey": "company:c232ad387303440d8ea8a8ca",
+      "accountName": "Tbilisi Fashion",
+      "type": "delivery",
+      "amount": 32,
+      "parcelId": "9d84de9b26b0a23780619eec",
+      "note": "#100000048",
+      "createdAt": "2026-12-12T17:22:21.147Z",
+      "_id": "abd363e8781960b42f468eca"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 244,
+      "parcelId": "a9fd85ace6347d6df3935396",
+      "note": "#100000050",
+      "createdAt": "2026-12-03T14:27:21.147Z",
+      "_id": "2404290502ec733f36e7b6ef"
+    },
+    {
+      "accountKey": "company:c232ad387303440d8ea8a8ca",
+      "accountName": "Tbilisi Fashion",
+      "type": "delivery",
+      "amount": 207,
+      "parcelId": "e2f5c22136bf2b92d188219e",
+      "note": "#100000051",
+      "createdAt": "2026-12-01T16:36:21.147Z",
+      "_id": "8cd9f732c3321ac95432262f"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 53,
+      "parcelId": "b05b742f94f7d3afb5397207",
+      "note": "#100000052",
+      "createdAt": "2026-12-07T19:23:21.147Z",
+      "_id": "d24258d2411df92131ed431f"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 240,
+      "parcelId": "ab8e62f51c1fab0c3d309ac2",
+      "note": "#100000053",
+      "createdAt": "2026-12-10T15:02:21.147Z",
+      "_id": "52867dc76c36ae7c42943bc1"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 161,
+      "parcelId": "c408f97f8349fe1fa0778c0f",
+      "note": "#100000054",
+      "createdAt": "2026-12-11T15:59:21.147Z",
+      "_id": "edff0e96a79dbfde933d2206"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "delivery",
+      "amount": 142,
+      "parcelId": "7ff9cff00d4b989a412319d8",
+      "note": "#100000055",
+      "createdAt": "2026-12-11T21:06:21.147Z",
+      "_id": "05e002f2a03c21d21556b22a"
+    },
+    {
+      "accountKey": "guest:566777600",
+      "accountName": "Instagram: nini_store",
+      "type": "delivery",
+      "amount": 74,
+      "parcelId": "c8c53d31f27429bf816aab40",
+      "note": "#100000057",
+      "createdAt": "2026-12-12T15:49:21.147Z",
+      "_id": "6b4e893927e4def461700192"
+    },
+    {
+      "accountKey": "company:c232ad387303440d8ea8a8ca",
+      "accountName": "Tbilisi Fashion",
+      "type": "delivery",
+      "amount": 192,
+      "parcelId": "2e8ce5b625fa5cc5f5beab44",
+      "note": "#100000059",
+      "createdAt": "2026-12-02T14:14:21.147Z",
+      "_id": "9a0a4b5316f6280ec62eb7db"
+    },
+    {
+      "accountKey": "guest:591335228",
+      "accountName": "Tamar Khutsishvili",
+      "type": "delivery",
+      "amount": 31,
+      "parcelId": "35894c8668a6356965e314ad",
+      "note": "#100000062",
+      "createdAt": "2026-12-10T13:19:21.147Z",
+      "_id": "e1f3224b228a6b32f9e38fb3"
+    },
+    {
+      "accountKey": "company:c232ad387303440d8ea8a8ca",
+      "accountName": "Tbilisi Fashion",
+      "type": "delivery",
+      "amount": 97,
+      "parcelId": "ced889dc0b1654c547cc7e15",
+      "note": "#100000064",
+      "createdAt": "2026-12-05T16:23:21.147Z",
+      "_id": "74aa7bfab0f0e9a308dca5e9"
+    },
+    {
+      "accountKey": "company:f20a71a802fc3a40a3a6c416",
+      "accountName": "Demo Shop",
+      "type": "payout",
+      "amount": -150,
+      "note": "Bank transfer",
+      "byUserId": "d94a6a89709ca31a8755bfe2",
+      "createdAt": "2026-12-11T17:04:21.147Z",
+      "_id": "d08a51d14f83f424514a2d51"
+    },
+    {
+      "accountKey": "company:c232ad387303440d8ea8a8ca",
+      "accountName": "Tbilisi Fashion",
+      "type": "payout",
+      "amount": -80,
+      "note": "Bank transfer",
+      "byUserId": "d94a6a89709ca31a8755bfe2",
+      "createdAt": "2026-12-11T17:04:21.147Z",
+      "_id": "f6cc2909686c241649a838cf"
+    }
+  ]
+}

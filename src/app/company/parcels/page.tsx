@@ -1,6 +1,6 @@
 import { requireRole } from "@/lib/auth";
 import { dbConnect } from "@/lib/db";
-import { Parcel } from "@/lib/models";
+import { db } from "@/lib/models";
 import { getT } from "@/lib/i18n/server";
 import { toRows } from "@/lib/parcel-rows";
 import { STATUSES } from "@/lib/constants";
@@ -26,7 +26,7 @@ export default async function CompanyParcels({ searchParams }: PageProps<"/compa
     const re = new RegExp(escapeRe(q), "i");
     filter.$or = [{ trackingNumber: q }, { "recipient.phone": re }, { "recipient.firstName": re }, { "recipient.lastName": re }];
   }
-  const rows = await toRows(await Parcel.find(filter).sort({ createdAt: -1 }).limit(200).lean(), lang);
+  const rows = await toRows(await db.parcels().find(filter, { sort: { createdAt: -1 }, limit: 200 }), lang);
   return (
     <div className="grid gap-4">
       <form className="flex flex-wrap gap-2">

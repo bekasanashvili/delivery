@@ -4,8 +4,9 @@ import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { z } from "zod";
 import { dbConnect } from "@/lib/db";
-import { Company, User } from "@/lib/models";
+import { db } from "@/lib/models";
 import { endSession, startSession } from "@/lib/auth";
+import { newId } from "@/lib/store";
 import { homeForRole, type SessionPayload } from "@/lib/session";
 import { LANG_COOKIE } from "@/lib/i18n/server";
 
@@ -20,7 +21,7 @@ export async function loginAction(_: FormState, fd: FormData): Promise<FormState
   const email = String(fd.get("email") ?? "").toLowerCase().trim();
   const password = String(fd.get("password") ?? "");
   await dbConnect();
-  const user = await User.findOne({ email });
+  const user = await db.users().findOne({ email });
   if (!user || !user.active || !(await bcrypt.compare(password, user.passwordHash))) return { error: "invalid" };
   const payload: SessionPayload = {
     sub: String(user._id),
@@ -51,22 +52,32 @@ export async function registerAction(_: FormState, fd: FormData): Promise<FormSt
   if (d.type === "company" && !d.companyName) return { error: "required" };
   await dbConnect();
   const email = d.email.toLowerCase();
-  if (await User.exists({ email })) return { error: "emailTaken" };
+  if (await db.users().findOne({ email })) return { error: "emailTaken" };
 
-  const user = await User.create({
+  const userId = newId();
+  let companyId: string | undefined;
+  if (d.type === "company") {
+    const company = await db.companies().insertOne({
+      name: d.companyName!,
+      taxId: d.taxId || undefined,
+      ownerId: userId,
+      pickupAddresses: [],
+      createdAt: new Date(),
+    });
+    companyId = company._id;
+  }
+  const user = await db.users().insertOne({
+    _id: userId,
     firstName: d.firstName,
     lastName: d.lastName,
     email,
     phone: d.phone,
     passwordHash: await bcrypt.hash(d.password, 10),
     role: d.type,
-    ...(d.type === "company" ? { companyRole: "owner" } : {}),
+    active: true,
+    createdAt: new Date(),
+    ...(companyId ? { companyId, companyRole: "owner" as const } : {}),
   });
-  if (d.type === "company") {
-    const company = await Company.create({ name: d.companyName, taxId: d.taxId, ownerId: user._id });
-    user.companyId = company._id;
-    await user.save();
-  }
   await startSession({
     sub: String(user._id),
     role: user.role,

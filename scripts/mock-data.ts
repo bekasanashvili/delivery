@@ -3,8 +3,8 @@
  * Deterministic: the same parcels are generated every run.
  */
 import bcrypt from "bcryptjs";
-import type { Types } from "mongoose";
-import { Company, Counter, Ledger, Parcel, User, Zone, accountKeyForParcel } from "../src/lib/models";
+import { accountKeyForParcel, db, type CompanyDoc, type UserDoc } from "../src/lib/models";
+import { newId } from "../src/lib/store";
 import { calculatePrice } from "../src/lib/pricing";
 import type { FeePayer, PaymentType, Status } from "../src/lib/constants";
 
@@ -41,22 +41,27 @@ function pathTo(final: Status, viaHub: boolean): Status[] {
 
 export async function seedMockData() {
   const hash = await bcrypt.hash(DEMO_PASSWORD, 10);
-  const tbilisi = await Zone.find({ type: "tbilisi" }).lean();
-  const regions = await Zone.find({ type: "region" }).lean();
+  const tbilisi = await db.zones().find({ type: "tbilisi" }, { sort: { order: 1 } });
+  const regions = await db.zones().find({ type: "region" }, { sort: { order: 1 } });
   const byId = new Map([...tbilisi, ...regions].map((z) => [String(z._id), z]));
   const base = { passwordHash: hash };
+  type NewUser = Omit<UserDoc, "_id" | "active" | "createdAt" | "passwordHash"> & { passwordHash: string; active?: boolean };
+  const mkUser = (u: NewUser) => db.users().insertOne({ active: true, createdAt: new Date(), ...u });
+  type NewCompany = Omit<CompanyDoc, "_id" | "createdAt" | "pickupAddresses"> & { pickupAddresses: Omit<CompanyDoc["pickupAddresses"][number], "_id">[] };
+  const mkCompany = (c: NewCompany) =>
+    db.companies().insertOne({ ...c, createdAt: new Date(), pickupAddresses: c.pickupAddresses.map((a) => ({ _id: newId(), ...a })) });
 
   /* ---- people ---- */
-  const admin = await User.create({ ...base, firstName: "Admin", lastName: "Demo", phone: "555000000", email: "admin@demo.ge", role: "admin" });
+  const admin = await mkUser({ ...base, firstName: "Admin", lastName: "Demo", phone: "555000000", email: "admin@demo.ge", role: "admin" });
   const half = Math.ceil(tbilisi.length / 2);
-  const c1 = await User.create({ ...base, firstName: "Giorgi", lastName: "Kurieri", phone: "555100001", email: "courier@demo.ge", role: "courier", zoneIds: tbilisi.slice(0, half).map((z) => z._id) });
-  const c2 = await User.create({ ...base, firstName: "Dato", lastName: "Mgzavri", phone: "555100002", email: "courier3@demo.ge", role: "courier", zoneIds: tbilisi.slice(half).map((z) => z._id) });
-  const c3 = await User.create({ ...base, firstName: "Nino", lastName: "Regioni", phone: "555100003", email: "courier2@demo.ge", role: "courier", zoneIds: regions.map((z) => z._id) });
-  await User.create({ ...base, firstName: "Beka", lastName: "Old", phone: "555100004", email: "courier4@demo.ge", role: "courier", active: false, zoneIds: [] });
-  const individual = await User.create({ ...base, firstName: "Ana", lastName: "Gamgzavni", phone: "599123456", email: "user@demo.ge", role: "individual" });
+  const c1 = await mkUser({ ...base, firstName: "Giorgi", lastName: "Kurieri", phone: "555100001", email: "courier@demo.ge", role: "courier", zoneIds: tbilisi.slice(0, half).map((z) => z._id) });
+  const c2 = await mkUser({ ...base, firstName: "Dato", lastName: "Mgzavri", phone: "555100002", email: "courier3@demo.ge", role: "courier", zoneIds: tbilisi.slice(half).map((z) => z._id) });
+  const c3 = await mkUser({ ...base, firstName: "Nino", lastName: "Regioni", phone: "555100003", email: "courier2@demo.ge", role: "courier", zoneIds: regions.map((z) => z._id) });
+  await mkUser({ ...base, firstName: "Beka", lastName: "Old", phone: "555100004", email: "courier4@demo.ge", role: "courier", active: false, zoneIds: [] });
+  const individual = await mkUser({ ...base, firstName: "Ana", lastName: "Gamgzavni", phone: "599123456", email: "user@demo.ge", role: "individual" });
 
-  const owner = await User.create({ ...base, firstName: "Luka", lastName: "Maghazia", phone: "577222333", email: "company@demo.ge", role: "company", companyRole: "owner" });
-  const shop = await Company.create({
+  const owner = await mkUser({ ...base, firstName: "Luka", lastName: "Maghazia", phone: "577222333", email: "company@demo.ge", role: "company", companyRole: "owner" });
+  const shop = await mkCompany({
     name: "Demo Shop",
     taxId: "405123456",
     iban: "GE29NB0000000101904917",
@@ -66,21 +71,19 @@ export async function seedMockData() {
       { label: "Showroom", address: "Paliashvili St 44", zoneId: tbilisi[0]._id, phone: "577222334" },
     ],
   });
-  owner.companyId = shop._id;
-  await owner.save();
-  await User.create({ ...base, firstName: "Mari", lastName: "Operatori", phone: "577222335", email: "staff@demo.ge", role: "company", companyRole: "staff", companyId: shop._id });
+  await db.users().updateOne({ _id: owner._id }, { $set: { companyId: shop._id } });
+  await mkUser({ ...base, firstName: "Mari", lastName: "Operatori", phone: "577222335", email: "staff@demo.ge", role: "company", companyRole: "staff", companyId: shop._id });
 
-  const owner2 = await User.create({ ...base, firstName: "Tako", lastName: "Fashion", phone: "558444555", email: "fashion@demo.ge", role: "company", companyRole: "owner" });
-  const shop2 = await Company.create({
+  const owner2 = await mkUser({ ...base, firstName: "Tako", lastName: "Fashion", phone: "558444555", email: "fashion@demo.ge", role: "company", companyRole: "owner" });
+  const shop2 = await mkCompany({
     name: "Tbilisi Fashion",
     ownerId: owner2._id,
     pickupAddresses: [{ label: "Studio", address: "Tsereteli Ave 116", zoneId: tbilisi[8]._id, phone: "558444555" }],
   });
-  owner2.companyId = shop2._id;
-  await owner2.save();
+  await db.users().updateOne({ _id: owner2._id }, { $set: { companyId: shop2._id } });
 
   /* ---- parcels ---- */
-  const courierFor = (zoneId: Types.ObjectId) => {
+  const courierFor = (zoneId: string) => {
     const z = byId.get(String(zoneId))!;
     if (z.type === "region") return c3._id;
     return tbilisi.slice(0, half).some((t) => String(t._id) === String(zoneId)) ? c1._id : c2._id;
@@ -130,7 +133,7 @@ export async function seedMockData() {
     });
     const last = history[history.length - 1];
 
-    const parcel = await Parcel.create({
+    const parcel = await db.parcels().insertOne({
       trackingNumber: String(100_000_001 + i),
       senderUserId: owner === "individual" ? individual._id : undefined,
       companyId: company?._id,
@@ -153,14 +156,15 @@ export async function seedMockData() {
       deliveredAt: status === "DELIVERED" ? last.at : undefined,
       collected:
         status === "DELIVERED" && price.recipientPays > 0
-          ? { method: pick(["cash", "cash", "cash", "card", "offline"]), amount: price.recipientPays, at: last.at, courierId: deliveryCourierId }
+          ? { method: pick(["cash", "cash", "cash", "card", "offline"]), amount: price.recipientPays, at: last.at, courierId: deliveryCourierId! }
           : undefined,
       createdAt: created,
+      updatedAt: last.at,
     });
 
     if (status === "DELIVERED" && price.senderReceives !== 0) {
-      await Ledger.create({
-        accountKey: accountKeyForParcel(parcel.toObject()),
+      await db.ledger().insertOne({
+        accountKey: accountKeyForParcel(parcel),
         accountName: parcel.shopName || `${parcel.sender.firstName} ${parcel.sender.lastName}`,
         type: "delivery",
         amount: price.senderReceives,
@@ -170,11 +174,11 @@ export async function seedMockData() {
       });
     }
   }
-  await Counter.updateOne({ _id: "tracking" }, { $set: { seq: TOTAL } }, { upsert: true });
+  await db.counters().updateOne({ _id: "tracking" }, { $set: { seq: TOTAL } }, { upsert: true });
 
   /* ---- a couple of payouts already made ---- */
   for (const [key, name, amount] of [[`company:${shop._id}`, shop.name, 150], [`company:${shop2._id}`, shop2.name, 80]] as const) {
-    await Ledger.create({ accountKey: key, accountName: name, type: "payout", amount: -amount, note: "Bank transfer", byUserId: admin._id, createdAt: new Date(now - 3 * 86400_000) });
+    await db.ledger().insertOne({ accountKey: key, accountName: name, type: "payout", amount: -amount, note: "Bank transfer", byUserId: admin._id, createdAt: new Date(now - 3 * 86400_000) });
   }
 
   return {

@@ -1,7 +1,6 @@
-import { Types } from "mongoose";
 import { requireRole } from "@/lib/auth";
 import { dbConnect } from "@/lib/db";
-import { Parcel, Zone } from "@/lib/models";
+import { db } from "@/lib/models";
 import { getT } from "@/lib/i18n/server";
 import { getSettings } from "@/lib/parcels";
 import { gel, startOfTodayTbilisi } from "@/lib/format";
@@ -15,20 +14,20 @@ export default async function CourierPage() {
   const s = await requireRole("courier");
   const { t, lang } = await getT();
   await dbConnect();
-  const me = new Types.ObjectId(s.sub);
+  const me = s.sub;
   const today = startOfTodayTbilisi();
 
   const [open, doneToday, cash, settings] = await Promise.all([
-    Parcel.find({
+    db.parcels().find({
       $or: [
         { pickupCourierId: me, status: { $in: ["PICKUP_ASSIGNED", "PICKED_UP"] } },
         { deliveryCourierId: me, status: { $in: ["AT_HUB", "OUT_FOR_DELIVERY"] } },
       ],
-    }).sort({ createdAt: 1 }).lean(),
-    Parcel.countDocuments({
+    }, { sort: { createdAt: 1 } }),
+    db.parcels().countDocuments({
       "statusHistory": { $elemMatch: { byUserId: me, at: { $gte: today }, status: { $in: ["DELIVERED", "FAILED"] } } },
     }),
-    Parcel.aggregate<{ total: number }>([
+    db.parcels().aggregate<{ total: number }>([
       { $match: { "collected.courierId": me, "collected.method": "cash", "collected.at": { $gte: today } } },
       { $group: { _id: null, total: { $sum: "$collected.amount" } } },
     ]),
@@ -36,7 +35,7 @@ export default async function CourierPage() {
   ]);
 
   const zoneIds = [...new Set(open.flatMap((p) => [String(p.sender.zoneId), String(p.recipient.zoneId)]))];
-  const zones = new Map((await Zone.find({ _id: { $in: zoneIds } }).lean()).map((z) => [String(z._id), z]));
+  const zones = new Map((await db.zones().find({ _id: { $in: zoneIds } })).map((z) => [String(z._id), z]));
 
   const toCard = (p: (typeof open)[number], mode: CourierParcel["mode"]): CourierParcel => {
     const isPickupLeg = mode === "pickup" || mode === "inHand";

@@ -2,7 +2,7 @@ import { dbConnect } from "@/lib/db";
 import { getT } from "@/lib/i18n/server";
 import { requireRole } from "@/lib/auth";
 import { getZoneOptions } from "@/lib/zones";
-import { Zone } from "@/lib/models";
+import { db } from "@/lib/models";
 import { addZoneAction, toggleZoneAction } from "@/app/actions/admin";
 import { ActionForm } from "@/components/action-form";
 import { NativeSelect } from "@/components/field";
@@ -17,7 +17,7 @@ export default async function AdminZones() {
   const { t } = await getT();
   await dbConnect();
   const zones = await getZoneOptions(true);
-  const inactive = new Set((await Zone.find({ active: false }, { _id: 1 }).lean()).map((z) => String(z._id)));
+  const inactive = new Set((await db.zones().find({ active: false })).map((z) => String(z._id)));
 
   return (
     <div className="grid gap-6 lg:grid-cols-[1fr_340px]">

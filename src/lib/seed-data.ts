@@ -1,4 +1,4 @@
-import { Settings, Zone } from "./models";
+import { db } from "./models";
 
 export const DEFAULT_ZONES: { name_ka: string; name_en: string; type: "tbilisi" | "region" }[] = [
   { name_ka: "ვაკე", name_en: "Vake", type: "tbilisi" },
@@ -25,12 +25,12 @@ export const DEFAULT_ZONES: { name_ka: string; name_en: string; type: "tbilisi" 
 
 /** Idempotent: creates default settings and zones on an empty database. */
 export async function ensureSeed() {
-  await Settings.updateOne(
+  await db.settings().updateOne(
     { _id: "global" },
     { $setOnInsert: { tbilisiTariff: 5, regionTariff: 10, tbilisiViaHub: false, hubAddress: "" } },
     { upsert: true },
   );
-  if ((await Zone.estimatedDocumentCount()) === 0) {
-    await Zone.insertMany(DEFAULT_ZONES.map((z, i) => ({ ...z, order: i })));
+  if ((await db.zones().countDocuments()) === 0) {
+    await db.zones().insertMany(DEFAULT_ZONES.map((z, i) => ({ ...z, order: i, active: true })));
   }
 }

@@ -1,6 +1,6 @@
 import { requireRole } from "@/lib/auth";
 import { dbConnect } from "@/lib/db";
-import { Company, User, Zone } from "@/lib/models";
+import { db } from "@/lib/models";
 import { getT } from "@/lib/i18n/server";
 import { zoneName } from "@/lib/zones";
 import {
@@ -26,11 +26,11 @@ export default async function CompanyTeam() {
   await dbConnect();
   const isOwner = s.companyRole === "owner";
   const [company, members] = await Promise.all([
-    Company.findById(s.companyId).lean(),
-    User.find({ companyId: s.companyId }).sort({ createdAt: 1 }).lean(),
+    db.companies().findById(s.companyId ?? ""),
+    db.users().find({ companyId: s.companyId }, { sort: { createdAt: 1 } }),
   ]);
   if (!company) return null;
-  const zones = new Map((await Zone.find({ _id: { $in: company.pickupAddresses.map((a) => a.zoneId) } }).lean()).map((z) => [String(z._id), z]));
+  const zones = new Map((await db.zones().find({ _id: { $in: company.pickupAddresses.map((a) => a.zoneId) } })).map((z) => [String(z._id), z]));
 
   return (
     <div className="grid gap-6 lg:grid-cols-2">

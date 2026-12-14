@@ -4,7 +4,7 @@ import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { requireRole } from "@/lib/auth";
 import { dbConnect } from "@/lib/db";
-import { Ledger, Settings, User, Zone } from "@/lib/models";
+import { db } from "@/lib/models";
 import { ActionError, adminAssign, adminRetry, adminReturn } from "@/lib/parcels";
 import { ZONE_TYPES } from "@/lib/constants";
 import type { FormState } from "./auth";
@@ -60,13 +60,16 @@ export async function addCourierAction(_: FormState, fd: FormData): Promise<Form
   const d = courierSchema.safeParse(Object.fromEntries(fd));
   if (!d.success) return { error: "required" };
   const email = d.data.email.toLowerCase();
-  if (await User.exists({ email })) return { error: "emailTaken" };
-  await User.create({
-    ...d.data,
+  if (await db.users().findOne({ email })) return { error: "emailTaken" };
+  const { password, ...profile } = d.data;
+  await db.users().insertOne({
+    ...profile,
     email,
-    passwordHash: await bcrypt.hash(d.data.password, 10),
+    passwordHash: await bcrypt.hash(password, 10),
     role: "courier",
     zoneIds: fd.getAll("zoneIds").map(String).filter((z) => oid.test(z)),
+    active: true,
+    createdAt: new Date(),
   });
   revalidatePath("/admin/couriers");
   return { ok: "saved" };
@@ -74,10 +77,7 @@ export async function addCourierAction(_: FormState, fd: FormData): Promise<Form
 
 export async function updateCourierAction(_: FormState, fd: FormData): Promise<FormState> {
   await admin();
-  await User.updateOne(
-    { _id: String(fd.get("id")), role: "courier" },
-    { $set: { zoneIds: fd.getAll("zoneIds").map(String).filter((z) => oid.test(z)), active: fd.get("active") === "on" } },
-  );
+  await db.users().updateOne({ _id: String(fd.get("id")), role: "courier" }, { $set: { zoneIds: fd.getAll("zoneIds").map(String).filter((z) => oid.test(z)), active: fd.get("active") === "on" } });
   revalidatePath("/admin/couriers");
   return { ok: "saved" };
 }
@@ -89,18 +89,15 @@ export async function addZoneAction(_: FormState, fd: FormData): Promise<FormSta
     .object({ name_ka: z.string().trim().min(1), name_en: z.string().trim().min(1), type: z.enum(ZONE_TYPES) })
     .safeParse(Object.fromEntries(fd));
   if (!d.success) return { error: "required" };
-  await Zone.create({ ...d.data, order: (await Zone.countDocuments()) + 1 });
+  await db.zones().insertOne({ ...d.data, order: (await db.zones().countDocuments()) + 1, active: true });
   revalidatePath("/admin/zones");
   return { ok: "saved" };
 }
 
 export async function toggleZoneAction(fd: FormData) {
   await admin();
-  const zone = await Zone.findById(String(fd.get("id")));
-  if (zone) {
-    zone.active = !zone.active;
-    await zone.save();
-  }
+  const zone = await db.zones().findById(String(fd.get("id")));
+  if (zone) await db.zones().updateOne({ _id: zone._id }, { $set: { active: !zone.active } });
   revalidatePath("/admin/zones");
 }
 
@@ -110,7 +107,8 @@ export async function recordPayoutAction(_: FormState, fd: FormData): Promise<Fo
   const amount = Number(fd.get("amount"));
   const accountKey = String(fd.get("accountKey") ?? "");
   if (!(amount > 0) || !/^(user|company|guest):/.test(accountKey)) return { error: "required" };
-  await Ledger.create({
+  await db.ledger().insertOne({
+    createdAt: new Date(),
     accountKey,
     accountName: String(fd.get("accountName") ?? accountKey),
     type: "payout",
@@ -129,11 +127,7 @@ export async function updateSettingsAction(_: FormState, fd: FormData): Promise<
     .object({ tbilisiTariff: z.coerce.number().min(0).max(1000), regionTariff: z.coerce.number().min(0).max(1000) })
     .safeParse(Object.fromEntries(fd));
   if (!d.success) return { error: "required" };
-  await Settings.updateOne(
-    { _id: "global" },
-    { $set: { ...d.data, tbilisiViaHub: fd.get("tbilisiViaHub") === "on", hubAddress: String(fd.get("hubAddress") ?? "").trim() } },
-    { upsert: true },
-  );
+  await db.settings().updateOne({ _id: "global" }, { $set: { ...d.data, tbilisiViaHub: fd.get("tbilisiViaHub") === "on", hubAddress: String(fd.get("hubAddress") ?? "").trim() } }, { upsert: true });
   revalidatePath("/", "layout");
   return { ok: "saved" };
 }

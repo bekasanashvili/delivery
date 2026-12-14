@@ -4,7 +4,8 @@ import { revalidatePath } from "next/cache";
 import { z } from "zod";
 import { dbConnect } from "@/lib/db";
 import { getSession, requireRole } from "@/lib/auth";
-import { Company, Parcel, Zone } from "@/lib/models";
+import { db, type ParcelDoc } from "@/lib/models";
+import { newId } from "@/lib/store";
 import { calculatePrice } from "@/lib/pricing";
 import {
   ActionError,
@@ -62,8 +63,8 @@ export async function createParcelAction(_: FormState, fd: FormData): Promise<Fo
   await dbConnect();
   const [settings, toZone, fromZone] = await Promise.all([
     getSettings(),
-    Zone.findById(d.recipient.zoneId).lean(),
-    Zone.findById(d.sender.zoneId).lean(),
+    db.zones().findById(d.recipient.zoneId),
+    db.zones().findById(d.sender.zoneId),
   ]);
   if (!toZone || !fromZone) return { error: "required" };
 
@@ -76,10 +77,12 @@ export async function createParcelAction(_: FormState, fd: FormData): Promise<Fo
   let shopName = d.shopName || undefined;
   if (session?.role === "company" && session.companyId) {
     companyId = session.companyId;
-    if (!shopName) shopName = (await Company.findById(companyId, { name: 1 }).lean())?.name;
+    if (!shopName) shopName = (await db.companies().findById(companyId))?.name;
   }
 
-  const parcel = new Parcel({
+  const now = new Date();
+  const parcel: ParcelDoc = {
+    _id: newId(),
     trackingNumber: await nextTrackingNumber(),
     senderUserId: session?.sub,
     companyId,
@@ -95,10 +98,12 @@ export async function createParcelAction(_: FormState, fd: FormData): Promise<Fo
     ...price,
     viaHub: await decideViaHub(d.sender.zoneId, d.recipient.zoneId, settings),
     status: "CREATED",
-    statusHistory: [{ status: "CREATED", at: new Date(), byUserId: session?.sub }],
-  });
+    statusHistory: [{ status: "CREATED", at: now, ...(session ? { byUserId: session.sub } : {}) }],
+    createdAt: now,
+    updatedAt: now,
+  };
   await autoAssignPickup(parcel);
-  await parcel.save();
+  await db.parcels().insertOne(parcel);
   redirect(`/track/${parcel.trackingNumber}?created=1`);
 }
 
