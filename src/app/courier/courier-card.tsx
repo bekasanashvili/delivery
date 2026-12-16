@@ -65,7 +65,15 @@ export function CourierCard({ parcel: p }: { parcel: CourierParcel }) {
           <StatusBadge status={p.status} />
         </div>
         <div className="grid gap-1.5 text-sm">
-          <p className="flex gap-2"><MapPin className="mt-0.5 size-4 shrink-0 text-muted-foreground" />{p.zone} · {p.address}</p>
+          <a
+            href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${p.address}, ${p.zone}, Georgia`)}`}
+            target="_blank"
+            rel="noreferrer"
+            className="flex gap-2 underline decoration-muted-foreground/40 underline-offset-4 hover:decoration-primary"
+            aria-label={`${t.common.openMap}: ${p.zone} · ${p.address}`}
+          >
+            <MapPin className="mt-0.5 size-4 shrink-0 text-primary" />{p.zone} · {p.address}
+          </a>
           {p.shopName && <p className="flex gap-2"><Store className="mt-0.5 size-4 shrink-0 text-muted-foreground" />{p.shopName}</p>}
           {p.mode === "inHand" && <p className="text-muted-foreground">→ {p.destination}</p>}
           {p.description && <p className="text-muted-foreground">{p.description}</p>}
@@ -76,16 +84,16 @@ export function CourierCard({ parcel: p }: { parcel: CourierParcel }) {
           </div>
         )}
         <div className="flex flex-wrap gap-2">
-          <a href={`tel:${p.phone}`} className="inline-flex h-9 items-center gap-1.5 rounded-lg border px-3 text-sm hover:bg-muted">
+          <a href={`tel:${p.phone}`} className="inline-flex h-11 items-center gap-1.5 rounded-lg border px-4 text-sm hover:bg-muted">
             <Phone className="size-4" /> {t.courier.call}
           </a>
           {actions.map((a) => (
-            <Button key={a.action} className="flex-1" disabled={pending} onClick={() => run(a.action)}>{a.label}</Button>
+            <Button key={a.action} className="h-11 flex-1 text-base" disabled={pending} onClick={() => run(a.action)}>{a.label}</Button>
           ))}
           {p.status === "OUT_FOR_DELIVERY" && (
             <>
-              <Button className="flex-1" disabled={pending} onClick={() => (p.collect > 0 ? setDialog("deliver") : run("deliver"))}>{t.courier.deliver}</Button>
-              <Button variant="destructive" disabled={pending} onClick={() => setDialog("fail")}>{t.courier.fail}</Button>
+              <Button className="h-11 flex-1 text-base" disabled={pending} onClick={() => (p.collect > 0 ? setDialog("deliver") : run("deliver"))}>{t.courier.deliver}</Button>
+              <Button variant="destructive" className="h-11 px-4" disabled={pending} onClick={() => setDialog("fail")}>{t.courier.fail}</Button>
             </>
           )}
         </div>
@@ -103,7 +111,7 @@ export function CourierCard({ parcel: p }: { parcel: CourierParcel }) {
                   key={m}
                   type="button"
                   onClick={() => setMethod(m)}
-                  className={cn("rounded-lg border p-3 text-sm", method === m && "border-primary bg-primary/5 ring-1 ring-primary")}
+                  className={cn("h-12 rounded-lg border text-sm", method === m && "border-primary bg-primary/5 ring-1 ring-primary")}
                 >
                   {t.courier[m]}
                 </button>
@@ -114,6 +122,7 @@ export function CourierCard({ parcel: p }: { parcel: CourierParcel }) {
           )}
           <DialogFooter>
             <Button
+              className="h-11 w-full text-base sm:w-auto"
               disabled={pending || (dialog === "fail" && !reason.trim())}
               onClick={() => (dialog === "deliver" ? run("deliver", { method }) : run("fail", { reason }))}
             >

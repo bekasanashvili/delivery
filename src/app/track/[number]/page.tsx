@@ -1,4 +1,4 @@
-import { Check, CircleDot } from "lucide-react";
+import { Check, CircleDot, TriangleAlert, X } from "lucide-react";
 import { dbConnect } from "@/lib/db";
 import { db } from "@/lib/models";
 import { getT } from "@/lib/i18n/server";
@@ -41,6 +41,8 @@ export default async function TrackPage({ params, searchParams }: PageProps<"/tr
   const status = parcel.status as Status;
   const currentStep = STEPS.findIndex((s) => s.covers.includes(status));
   const history = [...parcel.statusHistory].reverse();
+  const failed = status === "FAILED";
+  const failReason = failed ? history.find((h) => h.status === "FAILED")?.note : undefined;
 
   return (
     <div className="mx-auto grid max-w-2xl gap-6 px-4 py-10">
@@ -66,16 +68,30 @@ export default async function TrackPage({ params, searchParams }: PageProps<"/tr
               {STEPS.map((s, i) => {
                 const done = i < currentStep || status === "DELIVERED";
                 const active = i === currentStep && status !== "DELIVERED";
+                const broken = active && failed;
                 return (
-                  <li key={s.key} className="grid justify-items-center gap-2 text-center">
-                    <span className={`grid size-8 place-items-center rounded-full ${done ? "bg-primary text-primary-foreground" : active ? "border-2 border-primary text-primary" : "bg-muted text-muted-foreground"}`}>
-                      {done ? <Check className="size-4" /> : <CircleDot className="size-4" />}
+                  <li key={s.key} className="grid min-w-0 content-start justify-items-center gap-2 text-center" aria-current={active ? "step" : undefined}>
+                    <span className={`grid size-9 place-items-center rounded-full ${broken ? "bg-destructive text-white" : done ? "bg-primary text-primary-foreground" : active ? "border-2 border-primary text-primary" : "bg-muted text-muted-foreground"}`}>
+                      {broken ? <X className="size-4" /> : done ? <Check className="size-4" /> : <CircleDot className="size-4" />}
                     </span>
-                    <span className={`text-xs ${active || done ? "" : "text-muted-foreground"}`}>{t.status[s.key]}</span>
+                    <span className={`text-xs leading-tight [overflow-wrap:anywhere] sm:text-sm ${broken ? "font-medium text-destructive" : active || done ? "font-medium" : "text-muted-foreground"}`}>
+                      {broken ? t.status.FAILED : t.track.steps[i]}
+                    </span>
                   </li>
                 );
               })}
             </ol>
+          )}
+
+          {failed && (
+            <div role="status" className="flex gap-3 rounded-lg border border-destructive/30 bg-destructive/10 p-4 text-sm">
+              <TriangleAlert className="mt-0.5 size-5 shrink-0 text-destructive" />
+              <div className="grid gap-1">
+                <p className="font-medium">{t.track.failedTitle}</p>
+                {failReason && <p>{t.track.failedReason}: {failReason}</p>}
+                <p className="text-muted-foreground">{t.track.failedNext}</p>
+              </div>
+            </div>
           )}
 
           <dl className="grid grid-cols-2 gap-4 text-sm sm:grid-cols-3">
@@ -87,12 +103,13 @@ export default async function TrackPage({ params, searchParams }: PageProps<"/tr
           </dl>
 
           <div>
-            <h2 className="mb-3 text-sm font-medium">{t.track.history}</h2>
+            <h2 className="mb-3 text-lg font-semibold">{t.track.history}</h2>
             <ol className="grid gap-3 border-l pl-4">
               {history.map((h, i) => (
                 <li key={i} className="relative text-sm">
-                  <span className="absolute -left-[21px] top-1.5 size-2.5 rounded-full bg-primary" />
+                  <span className={`absolute -left-[21px] top-1.5 size-2.5 rounded-full ${h.status === "FAILED" ? "bg-destructive" : "bg-primary"}`} />
                   <p className="font-medium">{t.status[h.status as Status]}</p>
+                  {h.status === "FAILED" && h.note && <p className="text-muted-foreground">{h.note}</p>}
                   <p className="text-xs text-muted-foreground">{fmtDate(h.at, lang)}</p>
                 </li>
               ))}

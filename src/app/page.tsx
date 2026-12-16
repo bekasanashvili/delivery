@@ -19,40 +19,46 @@ export default async function Home() {
     <>
       <section className="relative overflow-hidden border-b">
         <div aria-hidden className="pointer-events-none absolute -right-40 -top-40 size-[520px] rounded-full bg-gold/10 blur-3xl" />
-        <div className="relative mx-auto grid max-w-6xl gap-8 px-4 py-16 md:py-24">
-          <div className="max-w-2xl">
-            <p className="mb-4 h-px w-16 bg-gold" aria-hidden />
-            <h1 className="text-3xl font-semibold tracking-tight text-balance md:text-5xl">{t.home.title}</h1>
-            <p className="mt-4 text-lg text-muted-foreground text-pretty">{t.home.subtitle}</p>
+        <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 md:grid-cols-[1.25fr_1fr] md:py-24">
+          <div className="grid gap-8">
+            <div className="max-w-2xl">
+              <h1 className="text-3xl font-semibold tracking-tight text-balance md:text-5xl">{t.home.title}</h1>
+              <p className="mt-4 text-lg text-muted-foreground text-pretty">{t.home.subtitle}</p>
+            </div>
+            <div className="max-w-xl"><TrackSearch size="lg" /></div>
+            <div className="flex flex-wrap gap-3">
+              <LinkButton href="/send" size="lg" className="h-11 bg-gold px-5 text-base text-navy hover:bg-gold/85">{t.home.sendCta}</LinkButton>
+              <LinkButton href="/register?type=company" size="lg" variant="outline" className="h-11 border-gold/60 bg-transparent px-5 text-base hover:bg-gold/10">{t.home.businessCta}</LinkButton>
+            </div>
           </div>
-          <div className="max-w-xl"><TrackSearch size="lg" /></div>
-          <div className="flex flex-wrap gap-3">
-            <LinkButton href="/send" size="lg" className="bg-gold text-navy hover:bg-gold/85">{t.home.sendCta}</LinkButton>
-            <LinkButton href="/register?type=company" size="lg" variant="outline" className="border-gold/60 bg-transparent hover:bg-gold/10">{t.home.businessCta}</LinkButton>
+          <div className="rounded-2xl border border-gold/40 bg-card p-6 shadow-[0_12px_40px_-16px_rgb(0_0_0/0.35)]">
+            <h2 className="font-sans text-sm font-medium text-muted-foreground">{t.home.pricesTitle}</h2>
+            <dl className="mt-4 grid grid-cols-2 divide-x">
+              <div className="pr-4">
+                <dt className="text-sm">{t.home.tbilisi}</dt>
+                <dd className="mt-1 whitespace-nowrap font-heading text-4xl font-semibold lining-nums tabular-nums text-primary lg:text-6xl">{gel(settings.tbilisiTariff)}</dd>
+              </div>
+              <div className="pl-4">
+                <dt className="text-sm">{t.home.region}</dt>
+                <dd className="mt-1 whitespace-nowrap font-heading text-4xl font-semibold lining-nums tabular-nums text-primary lg:text-6xl">{gel(settings.regionTariff)}</dd>
+              </div>
+            </dl>
+            <p className="mt-5 border-t pt-4 text-sm text-muted-foreground text-pretty">{t.home.priceNote}</p>
           </div>
         </div>
       </section>
-      <section className="mx-auto grid max-w-6xl gap-6 px-4 py-12 md:grid-cols-3">
-        {features.map((f) => (
-          <div key={f.title} className="rounded-xl border bg-card p-5">
-            <span className="mb-3 grid size-10 place-items-center rounded-lg bg-gold/20 text-navy ring-1 ring-gold/40 dark:text-gold"><f.icon className="size-5" /></span>
-            <h2 className="font-medium">{f.title}</h2>
-            <p className="mt-1 text-sm text-muted-foreground">{f.text}</p>
-          </div>
-        ))}
-      </section>
-      <section className="mx-auto max-w-6xl px-4 pb-16">
-        <h2 className="mb-4 text-xl font-semibold">{t.home.tariffs}</h2>
-        <div className="grid max-w-md grid-cols-2 gap-4">
-          <div className="rounded-xl border bg-card p-5">
-            <p className="text-sm text-muted-foreground">{t.home.tbilisi}</p>
-            <p className="text-2xl font-semibold">{gel(settings.tbilisiTariff)}</p>
-          </div>
-          <div className="rounded-xl border bg-card p-5">
-            <p className="text-sm text-muted-foreground">{t.home.region}</p>
-            <p className="text-2xl font-semibold">{gel(settings.regionTariff)}</p>
-          </div>
-        </div>
+      <section className="mx-auto max-w-6xl px-4 py-12">
+        <ul className="grid gap-8 md:grid-cols-3">
+          {features.map((f) => (
+            <li key={f.title} className="flex gap-3">
+              <f.icon className="mt-0.5 size-5 shrink-0 text-gold" aria-hidden />
+              <div>
+                <h2 className="text-lg font-semibold">{f.title}</h2>
+                <p className="mt-1 text-sm text-muted-foreground text-pretty">{f.text}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
       </section>
     </>
   );

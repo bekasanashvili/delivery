@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 export function AreaNav({ items }: { items: { href: string; label: string }[] }) {
   const path = usePathname();
   return (
-    <nav className="-mx-4 flex gap-1 overflow-x-auto border-b px-4">
+    <nav className="-mx-4 flex gap-1 overflow-x-auto border-b px-4 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
       {items.map((i) => {
         const active = path === i.href || (i.href.split("/").length > 2 && path.startsWith(i.href));
         return (

@@ -55,7 +55,7 @@ export default async function CompanyOverview() {
         <Stat label={t.company.cod30} value={gel(cod[0]?.total ?? 0)} />
       </div>
       <section className="rounded-xl border bg-card p-4">
-        <h2 className="mb-4 text-sm font-medium">{t.company.perDay}</h2>
+        <h2 className="mb-4 text-lg font-semibold">{t.company.perDay}</h2>
         <div className="flex h-40 items-end gap-1.5" role="img" aria-label={t.company.perDay}>
           {days.map((d) => (
             <div key={d.k} className="flex flex-1 flex-col items-center gap-1" title={`${d.k}: ${d.n}`}>

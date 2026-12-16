@@ -1,5 +1,7 @@
 const en = {
   nav: {
+    menu: "Menu",
+    help: "Help",
     track: "Track",
     send: "Send a parcel",
     login: "Sign in",
@@ -11,6 +13,8 @@ const en = {
     admin: "Admin",
   },
   home: {
+    priceNote: "Delivery fee per parcel. Pickup from your address is included.",
+    pricesTitle: "Delivery price",
     title: "Fast delivery across Georgia",
     subtitle: "We pick up from your door and deliver in Tbilisi and every region. Cash on delivery, transparent fees, live tracking.",
     trackPlaceholder: "Tracking number, e.g. 100000001",
@@ -39,6 +43,10 @@ const en = {
     CANCELLED: "Cancelled",
   },
   track: {
+    steps: ["Registered", "Picked up", "On the way", "Delivered"] as string[],
+    failedTitle: "Delivery did not happen",
+    failedReason: "Reason",
+    failedNext: "We will try to deliver again or return the parcel to the sender. For questions, contact the sender.",
     title: "Track a parcel",
     notFound: "No parcel with this tracking number.",
     number: "Tracking number",
@@ -84,7 +92,7 @@ const en = {
     shopHint: "Shown to the recipient and the courier.",
     savedAddress: "Saved pickup address",
     none: "—",
-    description: "What's inside (optional)",
+    description: "What's inside",
     payment: "Payment",
     prepaid: "Goods already paid",
     cod: "Collect payment on delivery",
@@ -104,7 +112,7 @@ const en = {
     senderOwes: "You pay for delivery",
     submit: "Register parcel",
     required: "Please fill in all required fields.",
-    email: "Email (optional)",
+    email: "Email",
   },
   dash: {
     myParcels: "My parcels",
@@ -215,6 +223,9 @@ const en = {
     parcel: "Parcel",
   },
   common: {
+    optional: "optional",
+    next: "Next",
+    openMap: "Open in Maps",
     gel: "₾",
     save: "Save",
     yes: "Yes",
@@ -229,6 +240,8 @@ export type Dictionary = typeof en;
 
 const ka: Dictionary = {
   nav: {
+    menu: "მენიუ",
+    help: "დახმარება",
     track: "თვალყური",
     send: "ამანათის გაგზავნა",
     login: "შესვლა",
@@ -240,6 +253,8 @@ const ka: Dictionary = {
     admin: "ადმინი",
   },
   home: {
+    priceNote: "მიწოდების საფასური ერთ ამანათზე. აღება თქვენი მისამართიდან შედის ფასში.",
+    pricesTitle: "მიწოდების ფასი",
     title: "სწრაფი მიწოდება მთელ საქართველოში",
     subtitle: "კურიერი ამანათს თქვენი მისამართიდან აიღებს და მიიტანს თბილისში და ყველა რეგიონში. ადგილზე გადახდა, გამჭვირვალე ტარიფები, ონლაინ თვალყური.",
     trackPlaceholder: "თრექინგ ნომერი, მაგ. 100000001",
@@ -268,6 +283,10 @@ const ka: Dictionary = {
     CANCELLED: "გაუქმებულია",
   },
   track: {
+    steps: ["გაფორმდა", "აღებული", "გზაშია", "ჩაბარდა"],
+    failedTitle: "ამანათი ვერ ჩაბარდა",
+    failedReason: "მიზეზი",
+    failedNext: "კიდევ ვცდით მიტანას ან ამანათს დავუბრუნებთ გამგზავნს. კითხვებისთვის დაუკავშირდით გამგზავნს.",
     title: "ამანათის ძებნა",
     notFound: "ამ ნომრით ამანათი ვერ მოიძებნა.",
     number: "თრექინგ ნომერი",
@@ -313,7 +332,7 @@ const ka: Dictionary = {
     shopHint: "ჩანს მიმღებისთვის და კურიერისთვის.",
     savedAddress: "შენახული მისამართი",
     none: "—",
-    description: "შიგთავსი (არასავალდებულო)",
+    description: "შიგთავსი",
     payment: "გადახდა",
     prepaid: "ნივთი უკვე გადახდილია",
     cod: "თანხა აიღოს ჩაბარებისას",
@@ -333,7 +352,7 @@ const ka: Dictionary = {
     senderOwes: "თქვენ იხდით მიწოდებას",
     submit: "ამანათის რეგისტრაცია",
     required: "შეავსეთ ყველა სავალდებულო ველი.",
-    email: "ელფოსტა (არასავალდებულო)",
+    email: "ელფოსტა",
   },
   dash: {
     myParcels: "ჩემი ამანათები",
@@ -444,6 +463,9 @@ const ka: Dictionary = {
     parcel: "ამანათი",
   },
   common: {
+    optional: "არასავალდებულო",
+    next: "შემდეგი",
+    openMap: "რუკაზე გახსნა",
     gel: "₾",
     save: "შენახვა",
     yes: "კი",

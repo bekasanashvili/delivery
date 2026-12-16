@@ -1,10 +1,13 @@
 import { Label } from "@/components/ui/label";
 import { cn } from "@/lib/utils";
 
-export function Field({ label, htmlFor, hint, className, children }: { label: string; htmlFor?: string; hint?: string; className?: string; children: React.ReactNode }) {
+export function Field({ label, htmlFor, hint, optional, className, children }: { label: string; htmlFor?: string; hint?: string; optional?: string; className?: string; children: React.ReactNode }) {
   return (
     <div className={cn("grid gap-1.5", className)}>
-      <Label htmlFor={htmlFor}>{label}</Label>
+      <Label htmlFor={htmlFor}>
+        {label}
+        {optional && <span className="font-normal text-muted-foreground">({optional})</span>}
+      </Label>
       {children}
       {hint && <p className="text-xs text-muted-foreground">{hint}</p>}
     </div>

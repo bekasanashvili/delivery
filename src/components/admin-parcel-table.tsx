@@ -6,21 +6,20 @@ import type { ParcelRow } from "@/lib/parcel-rows";
 import { FINAL_STATUSES } from "@/lib/constants";
 import { Table, TableBody, TableCell, TableHead, TableHeader, TableRow } from "@/components/ui/table";
 import { Button } from "@/components/ui/button";
-import { NativeSelect } from "@/components/field";
+import { AutoSubmitSelect } from "@/components/auto-submit-select";
 import { StatusBadge } from "@/components/status-badge";
 
 type Courier = { id: string; name: string; active: boolean };
 
-function AssignForm({ row, kind, couriers, value, label, unassigned, assign }: { row: ParcelRow; kind: "pickup" | "delivery"; couriers: Courier[]; value?: string; label: string; unassigned: string; assign: string }) {
+function AssignForm({ row, kind, couriers, value, label, unassigned }: { row: ParcelRow; kind: "pickup" | "delivery"; couriers: Courier[]; value?: string; label: string; unassigned: string }) {
   return (
     <form action={assignCourierAction} className="flex items-center gap-1">
       <input type="hidden" name="id" value={row.id} />
       <input type="hidden" name="kind" value={kind} />
-      <NativeSelect name="courierId" defaultValue={value ?? ""} aria-label={label} className="h-8 min-w-32 text-xs">
+      <AutoSubmitSelect name="courierId" defaultValue={value ?? ""} aria-label={label} className="h-8 min-w-36 text-xs">
         <option value="">{unassigned}</option>
         {couriers.filter((c) => c.active || c.id === value).map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
-      </NativeSelect>
-      <Button type="submit" size="sm" variant="outline" className="h-8">{assign}</Button>
+      </AutoSubmitSelect>
     </form>
   );
 }
@@ -46,7 +45,7 @@ export async function AdminParcelTable({ rows, couriers }: { rows: ParcelRow[]; 
         <TableBody>
           {rows.map((r) => {
             const final = FINAL_STATUSES.includes(r.status);
-            const common = { row: r, couriers, unassigned: t.admin.unassignedOpt, assign: t.admin.assign };
+            const common = { row: r, couriers, unassigned: t.admin.unassignedOpt };
             return (
               <TableRow key={r.id} className="align-top">
                 <TableCell>
@@ -69,12 +68,12 @@ export async function AdminParcelTable({ rows, couriers }: { rows: ParcelRow[]; 
                 <TableCell className="text-right tabular-nums">{gel(r.recipientPays)}</TableCell>
                 <TableCell>
                   {final ? <span className="text-xs text-muted-foreground">{couriers.find((c) => c.id === r.pickupCourierId)?.name ?? "—"}</span>
-                    : <AssignForm {...common} kind="pickup" value={r.pickupCourierId} label={t.admin.pickupCourier} />}
+                    : <AssignForm {...common} key={`p-${r.pickupCourierId}`} kind="pickup" value={r.pickupCourierId} label={t.admin.pickupCourier} />}
                 </TableCell>
                 <TableCell>
                   {!r.viaHub ? <span className="text-xs text-muted-foreground">= {t.admin.pickupCourier}</span>
                     : final ? <span className="text-xs text-muted-foreground">{couriers.find((c) => c.id === r.deliveryCourierId)?.name ?? "—"}</span>
-                    : <AssignForm {...common} kind="delivery" value={r.deliveryCourierId} label={t.admin.deliveryCourier} />}
+                    : <AssignForm {...common} key={`d-${r.deliveryCourierId}`} kind="delivery" value={r.deliveryCourierId} label={t.admin.deliveryCourier} />}
                 </TableCell>
                 <TableCell>
                   <div className="flex flex-col gap-1">

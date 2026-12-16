@@ -16,7 +16,7 @@ export function ThemeToggle() {
     <button
       type="button"
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
-      className="grid size-8 place-items-center rounded-lg text-header-foreground/80 transition hover:bg-white/10 hover:text-gold"
+      className="grid size-10 place-items-center rounded-lg text-header-foreground/80 transition hover:bg-white/10 hover:text-gold"
       aria-label="Toggle dark mode"
     >
       {/* Both icons render; CSS picks one so server and client markup match. */}
