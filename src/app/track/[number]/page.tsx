@@ -1,4 +1,5 @@
-import { Check, CircleDot, TriangleAlert, X } from "lucide-react";
+import { TriangleAlert } from "lucide-react";
+import { STAGE, stagePath } from "@/lib/stages";
 import { dbConnect } from "@/lib/db";
 import { db } from "@/lib/models";
 import { getT } from "@/lib/i18n/server";
@@ -10,14 +11,6 @@ import { StatusBadge } from "@/components/status-badge";
 import { TrackSearch } from "@/components/track-search";
 
 export const metadata = { title: "Tracking" };
-
-// The four milestones the public sees, mapped from internal statuses.
-const STEPS: { key: Status; covers: Status[] }[] = [
-  { key: "CREATED", covers: ["CREATED", "PICKUP_ASSIGNED"] },
-  { key: "PICKED_UP", covers: ["PICKED_UP", "AT_HUB"] },
-  { key: "OUT_FOR_DELIVERY", covers: ["OUT_FOR_DELIVERY", "FAILED"] },
-  { key: "DELIVERED", covers: ["DELIVERED"] },
-];
 
 export default async function TrackPage({ params, searchParams }: PageProps<"/track/[number]">) {
   const { number } = await params;
@@ -39,9 +32,10 @@ export default async function TrackPage({ params, searchParams }: PageProps<"/tr
   const from = zones.find((z) => String(z._id) === String(parcel.sender.zoneId));
   const to = zones.find((z) => String(z._id) === String(parcel.recipient.zoneId));
   const status = parcel.status as Status;
-  const currentStep = STEPS.findIndex((s) => s.covers.includes(status));
   const history = [...parcel.statusHistory].reverse();
   const failed = status === "FAILED";
+  const { path, current } = stagePath(status, parcel.viaHub, parcel.statusHistory.map((h) => h.status as Status));
+  const finished = status === "DELIVERED" || status === "RETURNED" || status === "CANCELLED";
   const failReason = failed ? history.find((h) => h.status === "FAILED")?.note : undefined;
 
   return (
@@ -63,25 +57,26 @@ export default async function TrackPage({ params, searchParams }: PageProps<"/tr
             <StatusBadge status={status} />
           </div>
 
-          {currentStep >= 0 && (
-            <ol className="grid grid-cols-4 gap-2">
-              {STEPS.map((s, i) => {
-                const done = i < currentStep || status === "DELIVERED";
-                const active = i === currentStep && status !== "DELIVERED";
-                const broken = active && failed;
-                return (
-                  <li key={s.key} className="grid min-w-0 content-start justify-items-center gap-2 text-center" aria-current={active ? "step" : undefined}>
-                    <span className={`grid size-9 place-items-center rounded-full ${broken ? "bg-destructive text-white" : done ? "bg-primary text-primary-foreground" : active ? "border-2 border-primary text-primary" : "bg-muted text-muted-foreground"}`}>
-                      {broken ? <X className="size-4" /> : done ? <Check className="size-4" /> : <CircleDot className="size-4" />}
-                    </span>
-                    <span className={`text-xs leading-tight [overflow-wrap:anywhere] sm:text-sm ${broken ? "font-medium text-destructive" : active || done ? "font-medium" : "text-muted-foreground"}`}>
-                      {broken ? t.status.FAILED : t.track.steps[i]}
-                    </span>
-                  </li>
-                );
-              })}
-            </ol>
-          )}
+          <ol className="grid" style={{ gridTemplateColumns: `repeat(${path.length}, minmax(0, 1fr))` }}>
+            {path.map((key, i) => {
+              const st = STAGE[key];
+              const reached = i <= current;
+              const isCurrent = i === current && !finished;
+              return (
+                <li key={key} className="relative grid min-w-0 content-start justify-items-center gap-1.5 px-0.5 text-center" aria-current={i === current ? "step" : undefined}>
+                  {i > 0 && (
+                    <span aria-hidden className={`absolute top-[17px] right-[calc(50%+24px)] h-0.5 w-[calc(100%-48px)] rounded-full ${reached ? STAGE[path[i - 1]].line : "bg-border"}`} />
+                  )}
+                  <span className={`relative grid size-9 place-items-center rounded-full ${reached ? st.fill : "bg-muted text-muted-foreground"} ${isCurrent ? `ring-4 ${st.ring}` : ""}`}>
+                    <st.icon className="size-[18px]" />
+                  </span>
+                  <span className={`text-[11px] leading-tight [overflow-wrap:anywhere] sm:text-xs ${reached ? `font-medium ${st.text}` : "text-muted-foreground"}`}>
+                    {t.track.stage[key]}
+                  </span>
+                </li>
+              );
+            })}
+          </ol>
 
           {failed && (
             <div role="status" className="flex gap-3 rounded-lg border border-destructive/30 bg-destructive/10 p-4 text-sm">
@@ -97,7 +92,7 @@ export default async function TrackPage({ params, searchParams }: PageProps<"/tr
           <dl className="grid grid-cols-2 gap-4 text-sm sm:grid-cols-3">
             <div><dt className="text-muted-foreground">{t.track.from}</dt><dd>{zoneName(from, lang)}</dd></div>
             <div><dt className="text-muted-foreground">{t.track.to}</dt><dd>{zoneName(to, lang)}</dd></div>
-            {parcel.recipientPays > 0 && status !== "DELIVERED" && (
+            {parcel.recipientPays > 0 && !finished && (
               <div><dt className="text-muted-foreground">{t.track.toPay}</dt><dd className="font-semibold">{gel(parcel.recipientPays)}</dd></div>
             )}
           </dl>
@@ -107,7 +102,7 @@ export default async function TrackPage({ params, searchParams }: PageProps<"/tr
             <ol className="grid gap-3 border-l pl-4">
               {history.map((h, i) => (
                 <li key={i} className="relative text-sm">
-                  <span className={`absolute -left-[21px] top-1.5 size-2.5 rounded-full ${h.status === "FAILED" ? "bg-destructive" : "bg-primary"}`} />
+                  <span className={`absolute -left-[21px] top-1.5 size-2.5 rounded-full ${STAGE[h.status as Status]?.line ?? "bg-muted-foreground"}`} />
                   <p className="font-medium">{t.status[h.status as Status]}</p>
                   {h.status === "FAILED" && h.note && <p className="text-muted-foreground">{h.note}</p>}
                   <p className="text-xs text-muted-foreground">{fmtDate(h.at, lang)}</p>

@@ -16,7 +16,7 @@ function AssignForm({ row, kind, couriers, value, label, unassigned }: { row: Pa
     <form action={assignCourierAction} className="flex items-center gap-1">
       <input type="hidden" name="id" value={row.id} />
       <input type="hidden" name="kind" value={kind} />
-      <AutoSubmitSelect name="courierId" defaultValue={value ?? ""} aria-label={label} className="h-8 min-w-36 text-xs">
+      <AutoSubmitSelect name="courierId" defaultValue={value ?? ""} aria-label={label} className="h-7 w-32 px-1.5 text-xs">
         <option value="">{unassigned}</option>
         {couriers.filter((c) => c.active || c.id === value).map((c) => <option key={c.id} value={c.id}>{c.name}</option>)}
       </AutoSubmitSelect>
@@ -29,16 +29,14 @@ export async function AdminParcelTable({ rows, couriers }: { rows: ParcelRow[]; 
   if (!rows.length) return <p className="rounded-xl border bg-card p-6 text-sm text-muted-foreground">{t.dash.empty}</p>;
   return (
     <div className="overflow-x-auto rounded-xl border bg-card">
-      <Table>
+      <Table className="text-xs [&_td]:px-2 [&_td]:py-1.5 [&_td]:whitespace-normal [&_th]:h-auto [&_th]:px-2 [&_th]:py-2 [&_th]:text-xs [&_th]:whitespace-normal">
         <TableHeader>
           <TableRow>
             <TableHead>{t.admin.parcel}</TableHead>
-            <TableHead>{t.form.sender}</TableHead>
-            <TableHead>{t.form.recipient}</TableHead>
+            <TableHead>{t.form.sender} → {t.form.recipient}</TableHead>
             <TableHead>{t.dash.status}</TableHead>
             <TableHead className="text-right">{t.dash.amount}</TableHead>
-            <TableHead>{t.admin.pickupCourier}</TableHead>
-            <TableHead>{t.admin.deliveryCourier}</TableHead>
+            <TableHead>{t.admin.pickupCourier} / {t.admin.deliveryCourier}</TableHead>
             <TableHead />
           </TableRow>
         </TableHeader>
@@ -50,38 +48,31 @@ export async function AdminParcelTable({ rows, couriers }: { rows: ParcelRow[]; 
               <TableRow key={r.id} className="align-top">
                 <TableCell>
                   <Link className="font-mono text-primary hover:underline" href={`/track/${r.trackingNumber}`}>{r.trackingNumber}</Link>
-                  <div className="text-xs text-muted-foreground">{fmtDate(r.createdAt, lang)}</div>
-                  <div className="text-xs text-muted-foreground">{r.viaHub ? t.admin.viaHub : t.admin.direct}</div>
+                  <div className="text-[11px] text-muted-foreground">{fmtDate(r.createdAt, lang)} · {r.viaHub ? t.admin.viaHub : t.admin.direct}</div>
                 </TableCell>
                 <TableCell>
-                  <div>{r.shopName || r.senderName}</div>
-                  <div className="text-xs text-muted-foreground">{r.fromZone}</div>
-                </TableCell>
-                <TableCell>
-                  <div>{r.recipientName}</div>
-                  <div className="text-xs text-muted-foreground">{r.toZone} · {r.recipientPhone}</div>
+                  <div>{r.shopName || r.senderName} <span className="text-[11px] text-muted-foreground">· {r.fromZone}</span></div>
+                  <div>→ {r.recipientName} <span className="text-[11px] text-muted-foreground">· {r.toZone} · {r.recipientPhone}</span></div>
                 </TableCell>
                 <TableCell>
                   <StatusBadge status={r.status} />
-                  {r.failReason && r.status === "FAILED" && <div className="mt-1 max-w-48 text-xs text-muted-foreground">{r.failReason}</div>}
+                  {r.failReason && r.status === "FAILED" && <div className="mt-0.5 max-w-40 truncate text-[11px] text-muted-foreground" title={r.failReason}>{r.failReason}</div>}
                 </TableCell>
-                <TableCell className="text-right tabular-nums">{gel(r.recipientPays)}</TableCell>
-                <TableCell>
-                  {final ? <span className="text-xs text-muted-foreground">{couriers.find((c) => c.id === r.pickupCourierId)?.name ?? "—"}</span>
+                <TableCell className="text-right whitespace-nowrap! tabular-nums">{gel(r.recipientPays)}</TableCell>
+                <TableCell className="space-y-1">
+                  {final ? <div className="text-xs text-muted-foreground">{couriers.find((c) => c.id === r.pickupCourierId)?.name ?? "—"}</div>
                     : <AssignForm {...common} key={`p-${r.pickupCourierId}`} kind="pickup" value={r.pickupCourierId} label={t.admin.pickupCourier} />}
-                </TableCell>
-                <TableCell>
-                  {!r.viaHub ? <span className="text-xs text-muted-foreground">= {t.admin.pickupCourier}</span>
-                    : final ? <span className="text-xs text-muted-foreground">{couriers.find((c) => c.id === r.deliveryCourierId)?.name ?? "—"}</span>
+                  {!r.viaHub ? <div className="text-[11px] text-muted-foreground">= {t.admin.pickupCourier}</div>
+                    : final ? <div className="text-xs text-muted-foreground">{couriers.find((c) => c.id === r.deliveryCourierId)?.name ?? "—"}</div>
                     : <AssignForm {...common} key={`d-${r.deliveryCourierId}`} kind="delivery" value={r.deliveryCourierId} label={t.admin.deliveryCourier} />}
                 </TableCell>
                 <TableCell>
-                  <div className="flex flex-col gap-1">
+                  <div className="flex flex-col items-start gap-0.5">
                     {r.status === "FAILED" && (
-                      <form action={retryParcelAction}><input type="hidden" name="id" value={r.id} /><Button size="sm" type="submit">{t.admin.retry}</Button></form>
+                      <form action={retryParcelAction}><input type="hidden" name="id" value={r.id} /><Button size="xs" type="submit">{t.admin.retry}</Button></form>
                     )}
                     {["FAILED", "AT_HUB", "PICKED_UP"].includes(r.status) && (
-                      <form action={returnParcelAction}><input type="hidden" name="id" value={r.id} /><Button size="sm" variant="ghost" type="submit">{t.admin.markReturned}</Button></form>
+                      <form action={returnParcelAction}><input type="hidden" name="id" value={r.id} /><Button size="xs" variant="ghost" type="submit">{t.admin.markReturned}</Button></form>
                     )}
                   </div>
                 </TableCell>

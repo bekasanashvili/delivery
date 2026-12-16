@@ -37,10 +37,10 @@ export default async function AdminOverview() {
   return (
     <div className="grid gap-6">
       <div className="grid grid-cols-2 gap-4 lg:grid-cols-4">
-        <Stat label={t.admin.active} value={active} />
-        <Stat label={t.admin.unassigned} value={unassigned} accent={unassigned > 0} />
-        <Stat label={t.admin.failed} value={failed} accent={failed > 0} />
-        <Stat label={t.admin.deliveredToday} value={deliveredToday} />
+        <Stat label={t.admin.active} value={active} tone="violet" />
+        <Stat label={t.admin.unassigned} value={unassigned} tone="amber" />
+        <Stat label={t.admin.failed} value={failed} tone="red" />
+        <Stat label={t.admin.deliveredToday} value={deliveredToday} tone="emerald" />
       </div>
       <section className="grid gap-3">
         <h2 className="font-semibold">{t.admin.unassigned} / {t.admin.failed}</h2>

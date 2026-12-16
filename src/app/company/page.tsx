@@ -48,10 +48,10 @@ export default async function CompanyOverview() {
     <div className="grid gap-6">
       <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-6">
         <Stat label={t.dash.balance} value={gel(balance)} accent />
-        <Stat label={t.company.today} value={today} />
-        <Stat label={t.company.inProgress} value={inProgress} />
-        <Stat label={t.company.delivered30} value={delivered} />
-        <Stat label={t.company.failed30} value={failed} />
+        <Stat label={t.company.today} value={today} tone="sky" />
+        <Stat label={t.company.inProgress} value={inProgress} tone="violet" />
+        <Stat label={t.company.delivered30} value={delivered} tone="emerald" />
+        <Stat label={t.company.failed30} value={failed} tone="red" />
         <Stat label={t.company.cod30} value={gel(cod[0]?.total ?? 0)} />
       </div>
       <section className="rounded-xl border bg-card p-4">
